@@ -1,0 +1,5233 @@
+{
+ "cpu_ops": [
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4191,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4200,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4227,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4235,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4263,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4266,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4750,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4756,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4771,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4776,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4830,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::exp",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4838,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::neg",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 4892,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::chunk",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5235,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5240,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5247,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5254,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5260,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5266,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5267,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5269,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5488,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5493,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5501,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5506,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5509,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5513,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5518,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5534,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5579,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5582,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5586,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_conv_depthwise2d",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5598,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5603,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::resize_",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5611,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5641,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "ts": 5645,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5740,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5745,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::silu",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5794,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5963,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5968,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5982,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 5987,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6035,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6037,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6041,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6044,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6049,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6052,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split_with_sizes",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6416,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6422,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6462,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6464,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6466,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6474,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6475,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6798,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6803,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6817,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6820,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6922,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6925,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6935,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6937,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6954,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6956,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6960,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6962,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 6975,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7060,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7063,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7074,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7077,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7086,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7087,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7089,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7091,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7100,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7193,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "SelectiveScanFn",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7338,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7547,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7552,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7620,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7622,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7653,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7657,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7673,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7675,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 7912,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8158,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8165,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8173,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::select",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8181,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8189,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8194,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8196,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8389,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8392,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8455,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8457,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8459,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8462,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8466,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8470,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8474,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8478,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "ts": 8730,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9093,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9096,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9109,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9113,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9125,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9126,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9460,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9464,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9476,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9479,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9523,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::exp",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9528,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::neg",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9575,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::chunk",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9625,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9629,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9634,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9639,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9642,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9645,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9647,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 9650,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 9813,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 9817,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 9825,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 9832,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 9835,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 9838,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 9839,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::cudnn_convolution",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 9847,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 12246,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 12252,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::add_",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 12257,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 12292,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "ts": 12296,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12385,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12390,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::silu",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12428,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12576,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12579,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12590,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12594,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12632,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12634,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12637,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12639,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12642,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 12644,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split_with_sizes",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13423,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13431,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13437,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13440,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13478,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13482,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13484,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13494,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13496,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13919,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13924,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13935,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 13938,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14024,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14027,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14036,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14037,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14049,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14051,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14055,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14059,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14072,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14147,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14150,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14159,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14170,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14171,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14173,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14174,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14182,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14249,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "SelectiveScanFn",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14365,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14539,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14542,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14599,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14600,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14626,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14629,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14643,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14644,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14651,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14711,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14715,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14720,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14721,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::select",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14726,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14734,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14738,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14739,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14890,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14892,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14945,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14947,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14949,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14951,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14954,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::expand",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14959,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14967,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14970,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::expand",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14974,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14975,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14978,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14980,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::bmm",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 14984,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "ts": 15184,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16002,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16005,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16017,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16021,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16032,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16034,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16347,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16350,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16361,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16364,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16401,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::exp",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16406,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::neg",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16452,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::chunk",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16496,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16500,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16506,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16510,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16513,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16516,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16517,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 16518,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 16656,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 16661,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 16668,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 16674,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 16677,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 16680,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::cudnn_convolution",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 16688,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 18848,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 18853,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::add_",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 18858,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 18892,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "ts": 18894,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 18978,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 18982,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::silu",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19018,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19172,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19176,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19191,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19195,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19235,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19236,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19239,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19241,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19244,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19246,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split_with_sizes",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19501,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19506,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19512,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19540,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19542,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19543,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19550,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19551,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19808,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19813,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19823,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19826,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19913,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19915,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19924,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19937,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19939,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19942,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19946,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 19957,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20031,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20033,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20042,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20044,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20053,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20053,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20055,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20057,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20065,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20130,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20151,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "SelectiveScanFn",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20246,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20402,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20406,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20461,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20463,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20487,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20490,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20503,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20504,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20511,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20567,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20571,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20576,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20577,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::select",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20582,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20593,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20743,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20745,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20794,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20796,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20798,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20803,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::expand",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20807,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20812,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20815,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20818,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::expand",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20822,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20823,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20826,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20828,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::bmm",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 20832,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "ts": 21015,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21316,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21319,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21330,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21334,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21343,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21344,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21750,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21754,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21768,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21772,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21826,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::exp",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21831,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::neg",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21880,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::chunk",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21928,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21932,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21937,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21941,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21944,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21948,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21949,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 21950,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22105,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22110,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22117,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22121,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22123,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22125,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22127,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22140,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22173,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22176,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22180,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_conv_depthwise2d",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22191,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22195,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::resize_",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22204,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22232,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "ts": 22235,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22306,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22309,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::silu",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22342,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22470,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22473,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22484,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22487,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22524,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22525,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22527,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22529,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22533,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22535,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split_with_sizes",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22780,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22785,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22788,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22790,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22815,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22817,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22819,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22825,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 22826,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23109,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23113,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23125,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23128,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23229,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23233,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23244,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23246,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23258,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23260,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23263,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23265,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23277,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23355,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23358,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23368,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23371,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23390,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23391,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23392,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23394,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23402,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "SelectiveScanFn",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23576,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23683,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23686,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23739,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23741,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23762,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23765,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23777,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23778,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23785,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23839,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23843,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23847,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23849,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::select",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23854,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23860,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23866,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 23867,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 24016,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 24019,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 24066,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 24068,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 24070,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 24071,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 24075,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 24077,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 24080,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 24092,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "ts": 24292,
+   "pid": 1,
+   "tid": 1
+  }
+ ],
+ "device_kernels": [
+  {
+   "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float>, unsigned int, float, 4> >(at::native::ReduceOp<float, at::native::MeanOps<float, float>, unsigned int, float, 4>)",
+   "correlation": 1,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 2447,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::pair<float, float> >, unsigned int, float, 2> >(at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::pair<float, float> >, unsigned int, float, 2>)",
+   "correlation": 2,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 2658,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, at::detail::Array<char*, 2> >(int, at::native::CUDAFunctorOnSelf_add<float>, at::detail::Array<char*, 2>)",
+   "correlation": 3,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 2720,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::sqrt_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::sqrt_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 4,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 2763,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 5,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 2841,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+   "correlation": 6,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 2879,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+   "correlation": 7,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 2928,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 8,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 2966,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 9,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 3082,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 11,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 3600,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "ampere_sgemm_32x128_tn",
+   "correlation": 14,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 4567,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 15,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 4865,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "operators": [
+    "aten::exp"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 18,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 5173,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "operators": [
+    "aten::neg"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 19,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 5552,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel<0, float, int>(at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 1ul, at::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "correlation": 20,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 5625,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3",
+    "C04/backbone.mamba3.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::_conv_depthwise2d"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 21,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 5816,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "operators": [
+    "aten::silu"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_64x32_sliced1x4_tn",
+   "correlation": 24,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 6325,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x128_tn",
+   "correlation": 26,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 6657,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 27,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 6988,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 28,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 7107,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 4, 1, false, true, true, true, float, float> >(SSMParamsBase)",
+   "correlation": 33,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 8081,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "operators": [
+    "SelectiveScanFn"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tt",
+   "correlation": 37,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 8707,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba3"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void gemmk1_kernel<int, float, 256, 5, false, false, false, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, 0>(cublasGemmk1Params<float, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, biasType<cublasGemvTensorStridedBatched<float>::value_type, float>::type>)",
+   "correlation": 39,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 9314,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 40,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 9553,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "operators": [
+    "aten::exp"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 41,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 9590,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "operators": [
+    "aten::neg"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void cudnn::cnn::conv1D_NCHW_general<float, float, 256, false, false, 1>(float*, float const*, float const*, int, int, int, int, int, int, float, float)",
+   "correlation": 141,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 12044,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::cudnn_convolution"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 142,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 12275,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4",
+    "C04/backbone.mamba4.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::add_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 143,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 12448,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "operators": [
+    "aten::silu"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_128x32_nn",
+   "correlation": 147,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 13310,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void gemmk1_kernel<int, float, 256, 5, true, false, false, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, 0>(cublasGemmk1Params<float, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, biasType<cublasGemvTensorStridedBatched<float>::value_type, float>::type>)",
+   "correlation": 149,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 13731,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 150,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 14086,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 151,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 14188,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 16, 1, true, true, true, true, float, float> >(SSMParamsBase)",
+   "correlation": 152,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 14662,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "operators": [
+    "SelectiveScanFn"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void gemmk1_kernel<int, float, 256, 5, false, false, false, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, 0>(cublasGemmk1Params<float, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, biasType<cublasGemvTensorStridedBatched<float>::value_type, float>::type>)",
+   "correlation": 155,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 15148,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba4"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::bmm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+   "correlation": 156,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 15319,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "ampere_sgemm_64x32_sliced1x4_tn",
+   "correlation": 159,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 15635,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void splitKreduce_kernel<32, 16, int, float, float, float, float, true, true, false>(cublasSplitKParams<float>, float const*, float const*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*)",
+   "correlation": 160,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 15651,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void gemmk1_kernel<int, float, 256, 5, false, false, false, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, 0>(cublasGemmk1Params<float, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, biasType<cublasGemvTensorStridedBatched<float>::value_type, float>::type>)",
+   "correlation": 162,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 16205,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 163,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 16425,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "operators": [
+    "aten::exp"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 164,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 16466,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "operators": [
+    "aten::neg"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void cudnn::cnn::conv1D_NCHW_general<float, float, 256, false, false, 1>(float*, float const*, float const*, int, int, int, int, int, int, float, float)",
+   "correlation": 264,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 18644,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::cudnn_convolution"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 265,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 18874,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1",
+    "C04/backbone.mamba1.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::add_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 266,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 19039,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "operators": [
+    "aten::silu"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_128x32_nn",
+   "correlation": 269,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 19435,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void gemmk1_kernel<int, float, 256, 5, true, false, false, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, 0>(cublasGemmk1Params<float, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, biasType<cublasGemvTensorStridedBatched<float>::value_type, float>::type>)",
+   "correlation": 271,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 19694,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 272,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 19970,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 273,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 20071,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 4, 1, true, true, true, true, float, float> >(SSMParamsBase)",
+   "correlation": 274,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 20522,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "operators": [
+    "SelectiveScanFn"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void gemmk1_kernel<int, float, 256, 5, false, false, false, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, 0>(cublasGemmk1Params<float, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float, biasType<cublasGemvTensorStridedBatched<float>::value_type, float>::type>)",
+   "correlation": 277,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 20993,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba1"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::bmm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 280,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 21577,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 281,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 21855,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "operators": [
+    "aten::exp"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 282,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 21894,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "operators": [
+    "aten::neg"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 283,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 22152,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel<0, float, int>(at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 1ul, at::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "correlation": 284,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 22218,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2",
+    "C04/backbone.mamba2.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::_conv_depthwise2d"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 285,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 22359,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "operators": [
+    "aten::silu"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_64x32_sliced1x4_tn",
+   "correlation": 288,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 22716,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x128_tn",
+   "correlation": 290,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 22988,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 291,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 23288,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 292,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 23408,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 4, 1, false, true, true, true, float, float> >(SSMParamsBase)",
+   "correlation": 293,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 23795,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "operators": [
+    "SelectiveScanFn"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tt",
+   "correlation": 295,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 24270,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/backbone.mamba2"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+   "correlation": 296,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 24402,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+   "correlation": 297,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 24428,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "ampere_sgemm_64x32_sliced1x4_tn",
+   "correlation": 300,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 24737,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+   "correlation": 301,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 24798,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy<float, unsigned int, 3, 128, 1>(float*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<float, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+   "correlation": 302,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 24869,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 304,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 25219,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void splitKreduce_kernel<32, 16, int, float, float, float, float, true, true, false>(cublasSplitKParams<float>, float const*, float const*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*)",
+   "correlation": 305,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 25235,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 306,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 25386,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, at::detail::Array<char*, 2> >(int, at::native::CUDAFunctorOnSelf_add<float>, at::detail::Array<char*, 2>)",
+   "correlation": 307,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 25448,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+   "correlation": 308,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 25490,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+   "correlation": 309,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 25534,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 310,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 25568,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  }
+ ],
+ "scope_count": 8,
+ "module_kernel_status": "linked evidence present"
+}

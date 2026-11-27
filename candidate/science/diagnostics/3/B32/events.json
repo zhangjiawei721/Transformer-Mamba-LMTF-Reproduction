@@ -1,0 +1,11259 @@
+[
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mean",
+  "dur": 3353,
+  "ts": 0,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::detach",
+  "dur": 19,
+  "ts": 3401,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "detach",
+  "dur": 14,
+  "ts": 3405,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::sub",
+  "dur": 67,
+  "ts": 3439,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::var",
+  "dur": 98,
+  "ts": 3540,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::var",
+  "dur": 90,
+  "ts": 3547,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 3559,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::resize_",
+  "dur": 11,
+  "ts": 3575,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add",
+  "dur": 50,
+  "ts": 3659,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::sqrt",
+  "dur": 44,
+  "ts": 3734,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::div_",
+  "dur": 50,
+  "ts": 3796,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 23,
+  "ts": 3949,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 6,
+  "ts": 3960,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 6,
+  "ts": 3993,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 3996,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::cat",
+  "dur": 74,
+  "ts": 4019,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::linear",
+  "dur": 969,
+  "ts": 4178,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 16,
+  "ts": 4181,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 8,
+  "ts": 4187,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 4192,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 7,
+  "ts": 4201,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::addmm",
+  "dur": 912,
+  "ts": 4211,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 345,
+  "ts": 4245,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 9,
+  "ts": 5137,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::dropout",
+  "dur": 2,
+  "ts": 5286,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.0.attention",
+  "dur": 5859,
+  "ts": 5582,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 15,
+  "ts": 6104,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 6112,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 19,
+  "ts": 6139,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 7,
+  "ts": 6150,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 437,
+  "ts": 6170,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 430,
+  "ts": 6174,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 15,
+  "ts": 6868,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 6,
+  "ts": 6876,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 12,
+  "ts": 6899,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 6906,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 1,
+  "ts": 6999,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::exp",
+  "dur": 66,
+  "ts": 7010,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::neg",
+  "dur": 42,
+  "ts": 7085,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::chunk",
+  "dur": 57,
+  "ts": 7172,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::split",
+  "dur": 51,
+  "ts": 7178,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::narrow",
+  "dur": 20,
+  "ts": 7185,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 10,
+  "ts": 7194,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 7200,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::narrow",
+  "dur": 8,
+  "ts": 7207,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 6,
+  "ts": 7209,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 7212,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.0.attention.conv1d",
+  "dur": 378,
+  "ts": 7370,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::conv1d",
+  "dur": 195,
+  "ts": 7466,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::convolution",
+  "dur": 188,
+  "ts": 7473,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_convolution",
+  "dur": 177,
+  "ts": 7483,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 77,
+  "ts": 7490,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 73,
+  "ts": 7493,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 21,
+  "ts": 7496,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 14,
+  "ts": 7501,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 45,
+  "ts": 7520,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 6,
+  "ts": 7572,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 7575,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 3,
+  "ts": 7580,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 7582,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_conv_depthwise2d",
+  "dur": 52,
+  "ts": 7595,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 6,
+  "ts": 7601,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::resize_",
+  "dur": 10,
+  "ts": 7612,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::squeeze",
+  "dur": 6,
+  "ts": 7651,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 7655,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 12,
+  "ts": 7780,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 7787,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::silu",
+  "dur": 47,
+  "ts": 7846,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 10,
+  "ts": 8055,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 8061,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 67,
+  "ts": 8077,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 54,
+  "ts": 8082,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 15,
+  "ts": 8086,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 12,
+  "ts": 8089,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 31,
+  "ts": 8104,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_unsafe_view",
+  "dur": 4,
+  "ts": 8139,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::linear",
+  "dur": 384,
+  "ts": 8199,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 11,
+  "ts": 8202,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 6,
+  "ts": 8205,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 8209,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 367,
+  "ts": 8215,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 363,
+  "ts": 8218,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::split_with_sizes",
+  "dur": 20,
+  "ts": 8658,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 8666,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 8671,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 8674,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 10,
+  "ts": 8715,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 4,
+  "ts": 8718,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 8720,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 447,
+  "ts": 8730,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 443,
+  "ts": 8732,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 12,
+  "ts": 9344,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 4,
+  "ts": 9351,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 8,
+  "ts": 9368,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 9372,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 8,
+  "ts": 9517,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 9521,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 6,
+  "ts": 9535,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 9538,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 63,
+  "ts": 9559,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 61,
+  "ts": 9561,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 17,
+  "ts": 9564,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 13,
+  "ts": 9567,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 38,
+  "ts": 9583,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 9,
+  "ts": 9695,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 4,
+  "ts": 9699,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 8,
+  "ts": 9714,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 9719,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 49,
+  "ts": 9732,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 46,
+  "ts": 9734,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 14,
+  "ts": 9736,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 9739,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 27,
+  "ts": 9752,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 1,
+  "ts": 9858,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 0,
+  "ts": 9899,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "SelectiveScanFn",
+  "dur": 652,
+  "ts": 10065,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 11,
+  "ts": 10324,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 5,
+  "ts": 10329,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 6,
+  "ts": 10419,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 2,
+  "ts": 10422,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 24,
+  "ts": 10465,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 19,
+  "ts": 10469,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 10,
+  "ts": 10492,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 8,
+  "ts": 10494,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 9,
+  "ts": 10505,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 10,
+  "ts": 10591,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 10596,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 5,
+  "ts": 10604,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 10607,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::select",
+  "dur": 11,
+  "ts": 10614,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 10622,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 5,
+  "ts": 10628,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 10631,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 8,
+  "ts": 10867,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 10872,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::linear",
+  "dur": 400,
+  "ts": 10945,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 13,
+  "ts": 10947,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 5,
+  "ts": 10950,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 10953,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 382,
+  "ts": 10962,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 8,
+  "ts": 10966,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 10970,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 358,
+  "ts": 10975,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_unsafe_view",
+  "dur": 4,
+  "ts": 11338,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::flip",
+  "dur": 77,
+  "ts": 11479,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 17,
+  "ts": 11487,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 11,
+  "ts": 11491,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 11507,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.0.attention_r",
+  "dur": 4730,
+  "ts": 11655,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 13,
+  "ts": 11884,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 11891,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 13,
+  "ts": 11914,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 5,
+  "ts": 11921,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 411,
+  "ts": 11938,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 407,
+  "ts": 11941,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 9,
+  "ts": 12441,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 12446,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 7,
+  "ts": 12460,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 12464,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 0,
+  "ts": 12519,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::exp",
+  "dur": 43,
+  "ts": 12524,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::neg",
+  "dur": 29,
+  "ts": 12572,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::chunk",
+  "dur": 30,
+  "ts": 12629,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::split",
+  "dur": 26,
+  "ts": 12633,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::narrow",
+  "dur": 11,
+  "ts": 12638,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 7,
+  "ts": 12642,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 12646,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::narrow",
+  "dur": 6,
+  "ts": 12651,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 3,
+  "ts": 12653,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 12655,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.0.attention_r.conv1d",
+  "dur": 289,
+  "ts": 12808,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::conv1d",
+  "dur": 163,
+  "ts": 12881,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::convolution",
+  "dur": 156,
+  "ts": 12887,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_convolution",
+  "dur": 147,
+  "ts": 12895,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 62,
+  "ts": 12900,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 60,
+  "ts": 12901,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 18,
+  "ts": 12904,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 14,
+  "ts": 12907,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 36,
+  "ts": 12925,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 6,
+  "ts": 12966,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 12969,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 3,
+  "ts": 12974,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 12976,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_conv_depthwise2d",
+  "dur": 45,
+  "ts": 12986,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 7,
+  "ts": 12991,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::resize_",
+  "dur": 8,
+  "ts": 13002,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::squeeze",
+  "dur": 6,
+  "ts": 13034,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 13038,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 10,
+  "ts": 13118,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 13123,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::silu",
+  "dur": 40,
+  "ts": 13168,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 8,
+  "ts": 13300,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 13304,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 60,
+  "ts": 13320,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 48,
+  "ts": 13325,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 13,
+  "ts": 13328,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 13330,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 29,
+  "ts": 13343,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_unsafe_view",
+  "dur": 3,
+  "ts": 13376,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::linear",
+  "dur": 351,
+  "ts": 13433,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 10,
+  "ts": 13435,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 5,
+  "ts": 13438,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 13441,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 336,
+  "ts": 13447,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 332,
+  "ts": 13449,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::split_with_sizes",
+  "dur": 19,
+  "ts": 13847,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 13854,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 13859,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 13862,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 9,
+  "ts": 13899,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 5,
+  "ts": 13901,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 13904,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 327,
+  "ts": 13913,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 324,
+  "ts": 13915,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 10,
+  "ts": 14321,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 4,
+  "ts": 14327,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 7,
+  "ts": 14343,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 14347,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 7,
+  "ts": 14417,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 14420,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 5,
+  "ts": 14433,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 14436,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 56,
+  "ts": 14450,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 55,
+  "ts": 14451,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 15,
+  "ts": 14454,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 11,
+  "ts": 14457,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 34,
+  "ts": 14471,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 8,
+  "ts": 14575,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 14579,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 5,
+  "ts": 14593,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 14596,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 47,
+  "ts": 14610,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 45,
+  "ts": 14611,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 14,
+  "ts": 14613,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 14616,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 27,
+  "ts": 14629,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 0,
+  "ts": 14732,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 0,
+  "ts": 14766,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "SelectiveScanFn",
+  "dur": 841,
+  "ts": 14908,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 10,
+  "ts": 15074,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 4,
+  "ts": 15079,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 6,
+  "ts": 15163,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 2,
+  "ts": 15167,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 19,
+  "ts": 15201,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 15,
+  "ts": 15204,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 297,
+  "ts": 15222,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 293,
+  "ts": 15224,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 15525,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 12,
+  "ts": 15626,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 15632,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 7,
+  "ts": 15640,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 15644,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::select",
+  "dur": 10,
+  "ts": 15651,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 15658,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 5,
+  "ts": 15664,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 15666,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 7,
+  "ts": 15836,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 15840,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::linear",
+  "dur": 379,
+  "ts": 15916,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 12,
+  "ts": 15918,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 4,
+  "ts": 15921,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 15923,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 363,
+  "ts": 15932,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 9,
+  "ts": 15935,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 15940,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 340,
+  "ts": 15946,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_unsafe_view",
+  "dur": 3,
+  "ts": 16290,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::flip",
+  "dur": 61,
+  "ts": 16406,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 16,
+  "ts": 16412,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 11,
+  "ts": 16416,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 16431,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add",
+  "dur": 36,
+  "ts": 16477,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add",
+  "dur": 25,
+  "ts": 16522,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::layer_norm",
+  "dur": 114,
+  "ts": 16661,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::native_layer_norm",
+  "dur": 83,
+  "ts": 16666,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 16677,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 7,
+  "ts": 16690,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 6,
+  "ts": 16699,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 2,
+  "ts": 16738,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 1,
+  "ts": 16745,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 12,
+  "ts": 16821,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 16827,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.0.conv1",
+  "dur": 9331,
+  "ts": 16915,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::conv1d",
+  "dur": 9124,
+  "ts": 16993,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::convolution",
+  "dur": 9118,
+  "ts": 16998,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_convolution",
+  "dur": 9108,
+  "ts": 17005,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 69,
+  "ts": 17010,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 67,
+  "ts": 17012,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 22,
+  "ts": 17014,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 16,
+  "ts": 17018,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 40,
+  "ts": 17038,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 6,
+  "ts": 17083,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 17086,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 4,
+  "ts": 17091,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 17093,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::cudnn_convolution",
+  "dur": 8899,
+  "ts": 17102,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 21,
+  "ts": 26019,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 5,
+  "ts": 26034,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add_",
+  "dur": 53,
+  "ts": 26043,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::squeeze",
+  "dur": 8,
+  "ts": 26100,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 26105,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::gelu",
+  "dur": 51,
+  "ts": 26283,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::dropout",
+  "dur": 2,
+  "ts": 26407,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.0.conv2",
+  "dur": 347,
+  "ts": 26512,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::conv1d",
+  "dur": 204,
+  "ts": 26601,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::convolution",
+  "dur": 197,
+  "ts": 26607,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_convolution",
+  "dur": 187,
+  "ts": 26616,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 7,
+  "ts": 26624,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 26628,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 3,
+  "ts": 26633,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 26635,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::cudnn_convolution",
+  "dur": 102,
+  "ts": 26645,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 10,
+  "ts": 26751,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 2,
+  "ts": 26758,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add_",
+  "dur": 31,
+  "ts": 26763,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::squeeze",
+  "dur": 5,
+  "ts": 26797,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 26800,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 14,
+  "ts": 26877,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 26883,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::dropout",
+  "dur": 2,
+  "ts": 26933,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add",
+  "dur": 40,
+  "ts": 26957,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::layer_norm",
+  "dur": 85,
+  "ts": 27071,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::native_layer_norm",
+  "dur": 76,
+  "ts": 27076,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 27087,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 7,
+  "ts": 27100,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 7,
+  "ts": 27110,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 3,
+  "ts": 27144,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 1,
+  "ts": 27149,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.1.attention",
+  "dur": 4567,
+  "ts": 27280,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 11,
+  "ts": 27473,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 27479,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 15,
+  "ts": 27498,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 6,
+  "ts": 27506,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 386,
+  "ts": 27524,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 380,
+  "ts": 27528,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 9,
+  "ts": 28030,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 4,
+  "ts": 28035,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 8,
+  "ts": 28051,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 28055,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 2,
+  "ts": 28116,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::exp",
+  "dur": 45,
+  "ts": 28123,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::neg",
+  "dur": 33,
+  "ts": 28176,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::chunk",
+  "dur": 39,
+  "ts": 28239,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::split",
+  "dur": 34,
+  "ts": 28244,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::narrow",
+  "dur": 16,
+  "ts": 28251,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 8,
+  "ts": 28258,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 28263,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::narrow",
+  "dur": 5,
+  "ts": 28269,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 4,
+  "ts": 28270,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 28272,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.1.attention.conv1d",
+  "dur": 305,
+  "ts": 28409,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::conv1d",
+  "dur": 180,
+  "ts": 28479,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::convolution",
+  "dur": 174,
+  "ts": 28484,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_convolution",
+  "dur": 166,
+  "ts": 28491,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 71,
+  "ts": 28496,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 69,
+  "ts": 28498,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 19,
+  "ts": 28502,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 14,
+  "ts": 28506,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 42,
+  "ts": 28524,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 6,
+  "ts": 28571,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 28574,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 3,
+  "ts": 28579,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 28581,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_conv_depthwise2d",
+  "dur": 54,
+  "ts": 28592,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 7,
+  "ts": 28597,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::resize_",
+  "dur": 11,
+  "ts": 28610,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::squeeze",
+  "dur": 6,
+  "ts": 28649,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 28652,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 23,
+  "ts": 28739,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 28746,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::silu",
+  "dur": 46,
+  "ts": 28807,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 8,
+  "ts": 28953,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 28957,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 66,
+  "ts": 28975,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 53,
+  "ts": 28980,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 14,
+  "ts": 28985,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 11,
+  "ts": 28987,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 31,
+  "ts": 29001,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_unsafe_view",
+  "dur": 4,
+  "ts": 29037,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::linear",
+  "dur": 377,
+  "ts": 29098,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 12,
+  "ts": 29101,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 6,
+  "ts": 29105,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 29109,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 358,
+  "ts": 29116,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 353,
+  "ts": 29119,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::split_with_sizes",
+  "dur": 21,
+  "ts": 29542,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 29551,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 29556,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 29559,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 8,
+  "ts": 29597,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 5,
+  "ts": 29599,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 29602,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 335,
+  "ts": 29611,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 332,
+  "ts": 29613,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 11,
+  "ts": 30031,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 5,
+  "ts": 30037,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 8,
+  "ts": 30054,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 30058,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 7,
+  "ts": 30131,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 30134,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 5,
+  "ts": 30148,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 30151,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 59,
+  "ts": 30166,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 56,
+  "ts": 30168,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 15,
+  "ts": 30171,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 11,
+  "ts": 30174,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 35,
+  "ts": 30189,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 8,
+  "ts": 30294,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 30298,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 6,
+  "ts": 30312,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 30315,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 56,
+  "ts": 30328,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 55,
+  "ts": 30329,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 13,
+  "ts": 30331,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 30334,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 37,
+  "ts": 30346,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 1,
+  "ts": 30459,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 0,
+  "ts": 30493,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "SelectiveScanFn",
+  "dur": 553,
+  "ts": 30638,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 10,
+  "ts": 30808,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 5,
+  "ts": 30813,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 6,
+  "ts": 30899,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 2,
+  "ts": 30902,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 22,
+  "ts": 30941,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 17,
+  "ts": 30945,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 11,
+  "ts": 30965,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 8,
+  "ts": 30968,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 30979,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 10,
+  "ts": 31067,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 31073,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 6,
+  "ts": 31079,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 31082,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::select",
+  "dur": 12,
+  "ts": 31089,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 31098,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 5,
+  "ts": 31104,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 31107,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 7,
+  "ts": 31272,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 31276,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::linear",
+  "dur": 390,
+  "ts": 31367,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 9,
+  "ts": 31369,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 5,
+  "ts": 31372,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 31375,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 375,
+  "ts": 31381,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 10,
+  "ts": 31384,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 31390,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 350,
+  "ts": 31396,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_unsafe_view",
+  "dur": 4,
+  "ts": 31751,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::flip",
+  "dur": 62,
+  "ts": 31879,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 15,
+  "ts": 31887,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 11,
+  "ts": 31890,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 31905,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.1.attention_r",
+  "dur": 4406,
+  "ts": 32014,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 10,
+  "ts": 32187,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 32192,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 10,
+  "ts": 32210,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 4,
+  "ts": 32215,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 341,
+  "ts": 32230,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 337,
+  "ts": 32232,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 10,
+  "ts": 32669,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 32675,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 8,
+  "ts": 32689,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 32694,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 1,
+  "ts": 32761,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::exp",
+  "dur": 47,
+  "ts": 32767,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::neg",
+  "dur": 30,
+  "ts": 32821,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::chunk",
+  "dur": 32,
+  "ts": 32880,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::split",
+  "dur": 28,
+  "ts": 32884,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::narrow",
+  "dur": 12,
+  "ts": 32890,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 7,
+  "ts": 32895,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 32899,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::narrow",
+  "dur": 6,
+  "ts": 32904,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 3,
+  "ts": 32906,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 32908,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.1.attention_r.conv1d",
+  "dur": 299,
+  "ts": 33038,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::conv1d",
+  "dur": 172,
+  "ts": 33110,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::convolution",
+  "dur": 166,
+  "ts": 33115,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_convolution",
+  "dur": 158,
+  "ts": 33122,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 59,
+  "ts": 33126,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 57,
+  "ts": 33128,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 17,
+  "ts": 33130,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 13,
+  "ts": 33133,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 34,
+  "ts": 33150,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 10,
+  "ts": 33189,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 33196,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 3,
+  "ts": 33201,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 33203,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_conv_depthwise2d",
+  "dur": 54,
+  "ts": 33215,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 8,
+  "ts": 33219,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::resize_",
+  "dur": 10,
+  "ts": 33232,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::squeeze",
+  "dur": 6,
+  "ts": 33272,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 33276,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 9,
+  "ts": 33358,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 33363,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::silu",
+  "dur": 43,
+  "ts": 33407,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 8,
+  "ts": 33545,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 33549,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 66,
+  "ts": 33565,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 54,
+  "ts": 33570,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 14,
+  "ts": 33573,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 33576,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 31,
+  "ts": 33593,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_unsafe_view",
+  "dur": 2,
+  "ts": 33628,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::linear",
+  "dur": 355,
+  "ts": 33685,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 9,
+  "ts": 33688,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 5,
+  "ts": 33690,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 33693,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 340,
+  "ts": 33699,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 336,
+  "ts": 33701,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::split_with_sizes",
+  "dur": 19,
+  "ts": 34104,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 34111,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 34116,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 34119,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 8,
+  "ts": 34166,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 5,
+  "ts": 34168,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 34171,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 322,
+  "ts": 34180,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 319,
+  "ts": 34182,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 10,
+  "ts": 34582,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 4,
+  "ts": 34588,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 8,
+  "ts": 34603,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 34608,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 6,
+  "ts": 34678,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 34681,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 5,
+  "ts": 34694,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 34697,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 55,
+  "ts": 34711,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 54,
+  "ts": 34712,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 15,
+  "ts": 34715,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 11,
+  "ts": 34718,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 33,
+  "ts": 34732,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 8,
+  "ts": 34835,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 4,
+  "ts": 34839,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 7,
+  "ts": 34853,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 34857,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 47,
+  "ts": 34870,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 45,
+  "ts": 34871,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 13,
+  "ts": 34873,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 9,
+  "ts": 34876,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 27,
+  "ts": 34888,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 1,
+  "ts": 34992,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::to",
+  "dur": 1,
+  "ts": 35025,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "SelectiveScanFn",
+  "dur": 575,
+  "ts": 35165,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 10,
+  "ts": 35337,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 5,
+  "ts": 35342,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 7,
+  "ts": 35428,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 2,
+  "ts": 35432,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 22,
+  "ts": 35469,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 18,
+  "ts": 35472,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 24,
+  "ts": 35494,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 20,
+  "ts": 35497,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 13,
+  "ts": 35522,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 12,
+  "ts": 35617,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 35623,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 6,
+  "ts": 35632,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 35635,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::select",
+  "dur": 10,
+  "ts": 35642,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 35649,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 6,
+  "ts": 35655,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 35658,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 9,
+  "ts": 35830,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 35835,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::linear",
+  "dur": 388,
+  "ts": 35915,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 9,
+  "ts": 35917,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 5,
+  "ts": 35919,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 35922,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::matmul",
+  "dur": 373,
+  "ts": 35928,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 9,
+  "ts": 35931,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 3,
+  "ts": 35936,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mm",
+  "dur": 348,
+  "ts": 35942,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_unsafe_view",
+  "dur": 4,
+  "ts": 36295,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::flip",
+  "dur": 79,
+  "ts": 36447,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 21,
+  "ts": 36455,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_strided",
+  "dur": 14,
+  "ts": 36461,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 36480,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add",
+  "dur": 44,
+  "ts": 36539,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add",
+  "dur": 33,
+  "ts": 36596,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::layer_norm",
+  "dur": 148,
+  "ts": 36749,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::native_layer_norm",
+  "dur": 125,
+  "ts": 36767,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 14,
+  "ts": 36797,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 36816,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 8,
+  "ts": 36829,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 3,
+  "ts": 36880,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 2,
+  "ts": 36886,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 11,
+  "ts": 36951,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 36957,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.1.conv1",
+  "dur": 402,
+  "ts": 37032,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::conv1d",
+  "dur": 273,
+  "ts": 37104,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::convolution",
+  "dur": 268,
+  "ts": 37109,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_convolution",
+  "dur": 259,
+  "ts": 37116,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::contiguous",
+  "dur": 65,
+  "ts": 37121,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::clone",
+  "dur": 63,
+  "ts": 37122,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty_like",
+  "dur": 18,
+  "ts": 37125,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 15,
+  "ts": 37127,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 39,
+  "ts": 37145,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 6,
+  "ts": 37189,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 37192,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 3,
+  "ts": 37197,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 37199,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::cudnn_convolution",
+  "dur": 110,
+  "ts": 37207,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 8,
+  "ts": 37322,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 2,
+  "ts": 37328,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add_",
+  "dur": 32,
+  "ts": 37333,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::squeeze",
+  "dur": 5,
+  "ts": 37368,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 37371,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::gelu",
+  "dur": 43,
+  "ts": 37454,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::dropout",
+  "dur": 2,
+  "ts": 37554,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "user_annotation",
+  "name": "C04/encoder.attn_layers.1.conv2",
+  "dur": 326,
+  "ts": 37638,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::conv1d",
+  "dur": 201,
+  "ts": 37704,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::convolution",
+  "dur": 196,
+  "ts": 37708,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_convolution",
+  "dur": 190,
+  "ts": 37713,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 6,
+  "ts": 37717,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 37720,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 3,
+  "ts": 37725,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 37727,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::cudnn_convolution",
+  "dur": 108,
+  "ts": 37733,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::reshape",
+  "dur": 9,
+  "ts": 37847,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::_reshape_alias",
+  "dur": 2,
+  "ts": 37853,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add_",
+  "dur": 34,
+  "ts": 37858,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::squeeze",
+  "dur": 6,
+  "ts": 37896,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 37899,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 10,
+  "ts": 37992,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 37997,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::dropout",
+  "dur": 1,
+  "ts": 38048,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add",
+  "dur": 48,
+  "ts": 38071,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::layer_norm",
+  "dur": 86,
+  "ts": 38191,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::native_layer_norm",
+  "dur": 78,
+  "ts": 38195,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 38204,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 7,
+  "ts": 38217,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 7,
+  "ts": 38226,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 2,
+  "ts": 38265,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 1,
+  "ts": 38269,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::layer_norm",
+  "dur": 79,
+  "ts": 38385,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::native_layer_norm",
+  "dur": 72,
+  "ts": 38389,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 38397,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 7,
+  "ts": 38411,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 6,
+  "ts": 38420,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 2,
+  "ts": 38454,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 1,
+  "ts": 38458,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::linear",
+  "dur": 8296,
+  "ts": 38539,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::t",
+  "dur": 13,
+  "ts": 38541,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::transpose",
+  "dur": 7,
+  "ts": 38545,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 38549,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 5,
+  "ts": 38556,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::addmm",
+  "dur": 8215,
+  "ts": 38565,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 8,
+  "ts": 38594,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::view",
+  "dur": 21,
+  "ts": 46813,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::permute",
+  "dur": 18,
+  "ts": 46886,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 5,
+  "ts": 46896,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 12,
+  "ts": 46932,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 46940,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 5,
+  "ts": 46946,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 46949,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 4,
+  "ts": 46955,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 46957,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 5,
+  "ts": 46972,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 46974,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::select",
+  "dur": 14,
+  "ts": 46982,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 46992,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 5,
+  "ts": 47000,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47002,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 8,
+  "ts": 47028,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47033,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::repeat",
+  "dur": 149,
+  "ts": 47050,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::expand",
+  "dur": 7,
+  "ts": 47056,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47061,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 20,
+  "ts": 47068,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::alias",
+  "dur": 1,
+  "ts": 47092,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unfold",
+  "dur": 9,
+  "ts": 47097,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 47103,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unfold",
+  "dur": 6,
+  "ts": 47108,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 47111,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unfold",
+  "dur": 5,
+  "ts": 47115,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 3,
+  "ts": 47117,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::expand_as",
+  "dur": 8,
+  "ts": 47123,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::expand",
+  "dur": 5,
+  "ts": 47125,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47129,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 64,
+  "ts": 47134,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::mul",
+  "dur": 46,
+  "ts": 47210,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 8,
+  "ts": 47270,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 47274,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::select",
+  "dur": 8,
+  "ts": 47281,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47286,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 5,
+  "ts": 47291,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47294,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unsqueeze",
+  "dur": 5,
+  "ts": 47303,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47306,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::repeat",
+  "dur": 76,
+  "ts": 47316,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::expand",
+  "dur": 4,
+  "ts": 47318,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 0,
+  "ts": 47321,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::empty",
+  "dur": 10,
+  "ts": 47324,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::alias",
+  "dur": 1,
+  "ts": 47336,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unfold",
+  "dur": 4,
+  "ts": 47339,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 47341,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unfold",
+  "dur": 4,
+  "ts": 47345,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47347,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::unfold",
+  "dur": 4,
+  "ts": 47350,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47353,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::expand_as",
+  "dur": 6,
+  "ts": 47356,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::expand",
+  "dur": 4,
+  "ts": 47358,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47360,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::copy_",
+  "dur": 27,
+  "ts": 47364,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::add",
+  "dur": 36,
+  "ts": 47402,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 7,
+  "ts": 47464,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 2,
+  "ts": 47467,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 5,
+  "ts": 47474,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47476,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::slice",
+  "dur": 5,
+  "ts": 47481,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "cpu_op",
+  "name": "aten::as_strided",
+  "dur": 1,
+  "ts": 47484,
+  "pid": 1,
+  "tid": 1,
+  "args": {}
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float>, unsigned int, float, 4> >(at::native::ReduceOp<float, at::native::MeanOps<float, float>, unsigned int, float, 4>)",
+  "dur": 8,
+  "ts": 3341,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 1,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 49,
+  "ts": 3295,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 1
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 3498,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 2,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 25,
+  "ts": 3476,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 2
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::pair<float, float> >, unsigned int, float, 2> >(at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::pair<float, float> >, unsigned int, float, 2>)",
+  "dur": 33,
+  "ts": 3631,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 3,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 23,
+  "ts": 3610,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 3
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, at::detail::Array<char*, 2> >(int, at::native::CUDAFunctorOnSelf_add<float>, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 3703,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 4,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 19,
+  "ts": 3686,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 4
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::sqrt_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::sqrt_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 3773,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 5,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 20,
+  "ts": 3755,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 5
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 3839,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 6,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 23,
+  "ts": 3819,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 6
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy<float, unsigned int, 3, 64, 64>(float*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<float, unsigned int, 64, 64>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+  "dur": 4,
+  "ts": 4082,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 7,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 29,
+  "ts": 4057,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 7
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaStreamIsCapturing",
+  "dur": 3,
+  "ts": 4265,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 8
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaMalloc",
+  "dur": 312,
+  "ts": 4269,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 9
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 6,
+  "ts": 5051,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 10
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 1,
+  "ts": 5070,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 11
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tn",
+  "dur": 9,
+  "ts": 5106,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 12,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 29,
+  "ts": 5080,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 12
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 14,
+  "ts": 6546,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 13
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tn",
+  "dur": 15,
+  "ts": 6595,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 14,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 27,
+  "ts": 6571,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 14
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 7067,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 15,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 26,
+  "ts": 7045,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 15
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 7121,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 16,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 16,
+  "ts": 7107,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 16
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 7558,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 17,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 20,
+  "ts": 7540,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 17
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel<0, float, int>(at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 1ul, at::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+  "dur": 5,
+  "ts": 7643,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 18,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 14,
+  "ts": 7630,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 18
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 7886,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 19,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 18,
+  "ts": 7871,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 19
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 8129,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 20,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 15,
+  "ts": 8115,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 20
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 3,
+  "ts": 8549,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 21
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 1,
+  "ts": 8557,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 22
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tn",
+  "dur": 9,
+  "ts": 8575,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 23,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 16,
+  "ts": 8560,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 23
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 85,
+  "ts": 9056,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 24
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 1,
+  "ts": 9147,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 25
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x128_tn",
+  "dur": 4,
+  "ts": 9168,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 26,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 20,
+  "ts": 9151,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 26
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 2,
+  "ts": 9615,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 27,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 19,
+  "ts": 9597,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 27
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 2,
+  "ts": 9775,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 28,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 14,
+  "ts": 9761,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 28
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 4, 1, false, true, true, true, float, float> >(SSMParamsBase)",
+  "dur": 25,
+  "ts": 10540,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 29,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 20,
+  "ts": 10522,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 29
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 3,
+  "ts": 11298,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 30
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 1,
+  "ts": 11306,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 31
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tt",
+  "dur": 11,
+  "ts": 11328,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 32,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 19,
+  "ts": 11310,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 32
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::index_elementwise_kernel<128, 4, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1}>(int, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 11540,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 33,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 19,
+  "ts": 11522,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 33
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tn",
+  "dur": 15,
+  "ts": 12343,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 34,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 26,
+  "ts": 12318,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 34
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 12562,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 35,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 17,
+  "ts": 12545,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 35
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 12598,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 36,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 11,
+  "ts": 12587,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 36
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 12955,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 37,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 18,
+  "ts": 12938,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 37
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel<0, float, int>(at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 1ul, at::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+  "dur": 5,
+  "ts": 13028,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 38,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 12,
+  "ts": 13016,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 38
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 13202,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 39,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 16,
+  "ts": 13188,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 39
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 13367,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 40,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 14,
+  "ts": 13354,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 40
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 3,
+  "ts": 13757,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 41
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tn",
+  "dur": 9,
+  "ts": 13777,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 42,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 15,
+  "ts": 13762,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 42
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 2,
+  "ts": 14215,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 43
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x128_tn",
+  "dur": 4,
+  "ts": 14234,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 44,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 16,
+  "ts": 14219,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 44
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 2,
+  "ts": 14500,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 45,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 16,
+  "ts": 14484,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 45
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 2,
+  "ts": 14651,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 46,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 13,
+  "ts": 14638,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 46
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaStreamIsCapturing",
+  "dur": 3,
+  "ts": 15238,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 47
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaMalloc",
+  "dur": 267,
+  "ts": 15242,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 48
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 4, 1, false, true, true, true, float, float> >(SSMParamsBase)",
+  "dur": 25,
+  "ts": 15563,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 49,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 22,
+  "ts": 15543,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 49
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 3,
+  "ts": 16254,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 50
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tt",
+  "dur": 11,
+  "ts": 16280,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 51,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 20,
+  "ts": 16261,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 51
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::index_elementwise_kernel<128, 4, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1}>(int, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 16461,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 52,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 18,
+  "ts": 16444,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 52
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+  "dur": 2,
+  "ts": 16509,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 53,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 13,
+  "ts": 16497,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 53
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+  "dur": 2,
+  "ts": 16544,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 54,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 10,
+  "ts": 16534,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 54
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+  "dur": 5,
+  "ts": 16729,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 55,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 19,
+  "ts": 16712,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 55
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 17072,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 56,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 21,
+  "ts": 17052,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 56
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaStreamIsCapturing",
+  "dur": 2,
+  "ts": 17137,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 57
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaStreamGetPriority",
+  "dur": 2,
+  "ts": 17140,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 58
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaDeviceGetStreamPriorityRange",
+  "dur": 1,
+  "ts": 17143,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 59
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 11,
+  "ts": 17469,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 60
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 7,
+  "ts": 17482,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 61
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 7,
+  "ts": 17490,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 62
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 17498,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 63
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 17506,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 64
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 7,
+  "ts": 17514,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 65
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 17522,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 66
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 17530,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 67
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 17537,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 68
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 17545,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 69
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 17552,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 70
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 17560,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 71
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 7,
+  "ts": 18159,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 72
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18167,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 73
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18172,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 74
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18177,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 75
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18182,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 76
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18187,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 77
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18192,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 78
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18197,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 79
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18202,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 80
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18208,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 81
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18213,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 82
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18218,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 83
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 18514,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 84
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 18522,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 85
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18528,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 86
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 18533,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 87
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 18540,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 88
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18545,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 89
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18551,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 90
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18557,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 91
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18562,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 92
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 18568,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 93
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 18574,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 94
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18580,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 95
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18655,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 96
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18660,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 97
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18665,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 98
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18670,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 99
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18675,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 100
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 13,
+  "ts": 18680,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 101
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18694,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 102
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18699,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 103
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18703,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 104
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18707,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 105
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18711,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 106
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18716,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 107
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18780,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 108
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18785,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 109
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18789,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 110
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18793,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 111
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 2,
+  "ts": 18796,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 112
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 2,
+  "ts": 18799,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 113
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 2,
+  "ts": 18802,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 114
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18806,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 115
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 2,
+  "ts": 18809,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 116
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 2,
+  "ts": 18812,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 117
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 2,
+  "ts": 18816,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 118
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18819,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 119
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 18881,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 120
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18885,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 121
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18889,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 122
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18892,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 123
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18895,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 124
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18899,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 125
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18903,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 126
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 2,
+  "ts": 18907,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 127
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18910,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 128
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18914,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 129
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 18917,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 130
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 12,
+  "ts": 18921,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 131
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 7,
+  "ts": 20673,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 132
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 20682,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 133
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 20687,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 134
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 20692,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 135
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 20696,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 136
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 20701,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 137
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 20706,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 138
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 20710,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 139
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 20715,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 140
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 20720,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 141
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 4,
+  "ts": 20725,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 142
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 3,
+  "ts": 20730,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 143
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 10,
+  "ts": 22157,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 144
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22169,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 145
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22176,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 146
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22182,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 147
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22189,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 148
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22195,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 149
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22201,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 150
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22208,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 151
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22214,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 152
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22220,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 153
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22227,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 154
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22233,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 155
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 8,
+  "ts": 22717,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 156
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22727,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 157
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 22733,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 158
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 22740,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 159
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 22747,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 160
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 22754,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 161
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22761,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 162
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22768,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 163
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 5,
+  "ts": 22774,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 164
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 22780,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 165
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 6,
+  "ts": 22787,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 166
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaFuncGetAttributes",
+  "dur": 15,
+  "ts": 22795,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 167
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void cudnn::cnn::kern_precompute_indices<false>(int*, int, int, int, int, int)",
+  "dur": 2,
+  "ts": 25059,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 168,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 250,
+  "ts": 24812,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 168
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void precomputed_convolve_sgemm<float, 1024, 5, 5, 4, 3, 3, 1, false>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, bool, float const*, float const*, int*)",
+  "dur": 16,
+  "ts": 25922,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 169,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 858,
+  "ts": 25067,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 169
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 26090,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 170,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 16,
+  "ts": 26075,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 170
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 26329,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 171,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 18,
+  "ts": 26312,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 171
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaStreamIsCapturing",
+  "dur": 1,
+  "ts": 26683,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 172
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaStreamGetPriority",
+  "dur": 1,
+  "ts": 26686,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 173
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaDeviceGetStreamPriorityRange",
+  "dur": 1,
+  "ts": 26688,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 174
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void cudnn::cnn::kern_precompute_indices<false>(int*, int, int, int, int, int)",
+  "dur": 2,
+  "ts": 26727,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 175,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 17,
+  "ts": 26711,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 175
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void precomputed_convolve_sgemm<float, 1024, 5, 5, 4, 3, 3, 1, false>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, bool, float const*, float const*, int*)",
+  "dur": 15,
+  "ts": 26741,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 176,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 10,
+  "ts": 26731,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 176
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 26791,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 177,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 12,
+  "ts": 26778,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 177
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 26993,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 178,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 14,
+  "ts": 26980,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 178
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+  "dur": 5,
+  "ts": 27137,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 179,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 14,
+  "ts": 27124,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 179
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tn",
+  "dur": 15,
+  "ts": 27902,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 180,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 21,
+  "ts": 27882,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 180
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 28163,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 181,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 17,
+  "ts": 28147,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 181
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 28205,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 182,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 12,
+  "ts": 28193,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 182
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 28559,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 183,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 18,
+  "ts": 28543,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 183
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel<0, float, int>(at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 1ul, at::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+  "dur": 5,
+  "ts": 28643,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 184,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 14,
+  "ts": 28629,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 184
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 28846,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 185,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 17,
+  "ts": 28831,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 185
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 29026,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 186,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 15,
+  "ts": 29013,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 186
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 5,
+  "ts": 29442,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 187
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tn",
+  "dur": 9,
+  "ts": 29467,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 188,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 17,
+  "ts": 29451,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 188
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 3,
+  "ts": 29919,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 189
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x128_tn",
+  "dur": 4,
+  "ts": 29940,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 190,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 17,
+  "ts": 29924,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 190
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 2,
+  "ts": 30218,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 191,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 17,
+  "ts": 30202,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 191
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 2,
+  "ts": 30379,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 192,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 24,
+  "ts": 30355,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 192
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 4, 1, false, true, true, true, float, float> >(SSMParamsBase)",
+  "dur": 24,
+  "ts": 31014,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 193,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 19,
+  "ts": 30997,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 193
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 3,
+  "ts": 31715,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 194
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tt",
+  "dur": 11,
+  "ts": 31740,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 195,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 19,
+  "ts": 31722,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 195
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::index_elementwise_kernel<128, 4, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1}>(int, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 31936,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 196,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 17,
+  "ts": 31920,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 196
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tn",
+  "dur": 15,
+  "ts": 32564,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 197,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 19,
+  "ts": 32546,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 197
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 32808,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 198,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 18,
+  "ts": 32791,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 198
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 32848,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 199,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 11,
+  "ts": 32837,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 199
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 33178,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 200,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 17,
+  "ts": 33163,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 200
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel<0, float, int>(at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 1ul, at::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+  "dur": 5,
+  "ts": 33262,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 201,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 16,
+  "ts": 33249,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 201
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 33445,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 202,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 16,
+  "ts": 33430,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 202
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 33618,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 203,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 14,
+  "ts": 33604,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 203
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 2,
+  "ts": 34013,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 204
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tn",
+  "dur": 9,
+  "ts": 34032,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 205,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 15,
+  "ts": 34018,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 205
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 2,
+  "ts": 34476,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 206
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x128_tn",
+  "dur": 4,
+  "ts": 34496,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 207,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 16,
+  "ts": 34481,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 207
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 2,
+  "ts": 34759,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 208,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 16,
+  "ts": 34745,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 208
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 2,
+  "ts": 34911,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 209,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 14,
+  "ts": 34897,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 209
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 4, 1, false, true, true, true, float, float> >(SSMParamsBase)",
+  "dur": 24,
+  "ts": 35562,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 210,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 21,
+  "ts": 35543,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 210
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 3,
+  "ts": 36243,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 211
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tt",
+  "dur": 11,
+  "ts": 36281,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 212,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 33,
+  "ts": 36250,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 212
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::index_elementwise_kernel<128, 4, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1}>(int, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 36517,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 213,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 23,
+  "ts": 36497,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 213
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+  "dur": 2,
+  "ts": 36577,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 214,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 17,
+  "ts": 36562,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 214
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+  "dur": 2,
+  "ts": 36624,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 215,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 13,
+  "ts": 36612,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 215
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+  "dur": 5,
+  "ts": 36869,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 216,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 25,
+  "ts": 36847,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 216
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 37178,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 217,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 20,
+  "ts": 37160,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 217
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaStreamIsCapturing",
+  "dur": 1,
+  "ts": 37241,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 218
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaStreamGetPriority",
+  "dur": 2,
+  "ts": 37243,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 219
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaDeviceGetStreamPriorityRange",
+  "dur": 2,
+  "ts": 37246,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 220
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void cudnn::cnn::kern_precompute_indices<false>(int*, int, int, int, int, int)",
+  "dur": 2,
+  "ts": 37294,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 221,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 15,
+  "ts": 37279,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 221
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void precomputed_convolve_sgemm<float, 1024, 5, 5, 4, 3, 3, 1, false>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, bool, float const*, float const*, int*)",
+  "dur": 16,
+  "ts": 37309,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 222,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 11,
+  "ts": 37298,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 222
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 37361,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 223,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 13,
+  "ts": 37348,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 223
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+  "dur": 2,
+  "ts": 37491,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 224,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 16,
+  "ts": 37477,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 224
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaStreamIsCapturing",
+  "dur": 1,
+  "ts": 37763,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 225
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaStreamGetPriority",
+  "dur": 1,
+  "ts": 37765,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 226
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaDeviceGetStreamPriorityRange",
+  "dur": 1,
+  "ts": 37766,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 227
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void cudnn::cnn::kern_precompute_indices<false>(int*, int, int, int, int, int)",
+  "dur": 2,
+  "ts": 37817,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 228,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 20,
+  "ts": 37798,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 228
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void precomputed_convolve_sgemm<float, 1024, 5, 5, 4, 3, 3, 1, false>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, bool, float const*, float const*, int*)",
+  "dur": 15,
+  "ts": 37833,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 229,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 12,
+  "ts": 37821,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 229
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 37887,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 230,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 14,
+  "ts": 37874,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 230
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 38114,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 231,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 18,
+  "ts": 38097,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 231
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+  "dur": 5,
+  "ts": 38257,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 232,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 19,
+  "ts": 38240,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 232
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+  "dur": 5,
+  "ts": 38448,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 233,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 17,
+  "ts": 38432,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 233
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 4,
+  "ts": 38909,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 234
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+  "dur": 1,
+  "ts": 38939,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 235
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "ampere_sgemm_32x32_sliced1x4_tn",
+  "dur": 7,
+  "ts": 38968,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 236,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 25,
+  "ts": 38946,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 236
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void splitKreduce_kernel<32, 16, int, float, float, float, float, true, true, false>(cublasSplitKParams<float>, float const*, float const*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*)",
+  "dur": 3,
+  "ts": 46736,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 237,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 7747,
+  "ts": 38997,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 237
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 2,
+  "ts": 47189,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 238,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 23,
+  "ts": 47168,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 238
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 47251,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 239,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 14,
+  "ts": 47238,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 239
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+  "dur": 2,
+  "ts": 47386,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 240,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 13,
+  "ts": 47374,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 240
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "kernel",
+  "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+  "dur": 3,
+  "ts": 47434,
+  "pid": 2,
+  "tid": 2,
+  "args": {
+   "correlation": 241,
+   "device": 0
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaLaunchKernel",
+  "dur": 12,
+  "ts": 47422,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 241
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaDeviceSynchronize",
+  "dur": 17,
+  "ts": 47740,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 242
+  }
+ },
+ {
+  "ph": "X",
+  "cat": "cuda_runtime",
+  "name": "cudaDeviceSynchronize",
+  "dur": 3,
+  "ts": 47849,
+  "pid": 1,
+  "tid": 1,
+  "args": {
+   "correlation": 243
+  }
+ }
+]

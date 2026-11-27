@@ -1,0 +1,185 @@
+package	path	terms
+01-reader.zip	candidate/C01_ACCEPTED_CONVERSION_INDEX.json	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/CITATION.cff	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/LICENSE	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/MANUAL_SOURCES.md	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/README.md	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/THIRD_PARTY_NOTICES.md	Upstream notices / attribution
+01-reader.zip	candidate/common.py	MIT (author-controlled portions)
+01-reader.zip	candidate/conversion_anchor.json	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/conversion_index.py	MIT (author-controlled portions)
+01-reader.zip	candidate/data_identity.json	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/diagnostic.py	MIT (author-controlled portions)
+01-reader.zip	candidate/extension_hashes.json	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/extensions/C02/controls.py	MIT (author-controlled portions)
+01-reader.zip	candidate/extensions/C02/train_PatchTST.py	MIT (author-controlled portions)
+01-reader.zip	candidate/extensions/C02/train_S_Mamba.py	MIT (author-controlled portions)
+01-reader.zip	candidate/external_files.json	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/kernel.py	MIT (author-controlled portions)
+01-reader.zip	candidate/model_identity.py	MIT (author-controlled portions)
+01-reader.zip	candidate/notices/ATTRIBUTIONS.md	Upstream notices / attribution
+01-reader.zip	candidate/notices/Apache-2.0.txt	Upstream notices / attribution
+01-reader.zip	candidate/notices/ETDataset_CC_BY_ND.txt	Upstream notices / attribution
+01-reader.zip	candidate/notices/FlashAttention-PyTorch_MIT.txt	Upstream notices / attribution
+01-reader.zip	candidate/notices/Flowformer_MIT.txt	Upstream notices / attribution
+01-reader.zip	candidate/notices/Informer2020_Apache.txt	Upstream notices / attribution
+01-reader.zip	candidate/notices/PatchTST_LICENSE.txt	Upstream notices / attribution
+01-reader.zip	candidate/notices/RevIN_ETRI_MIT.txt	Upstream notices / attribution
+01-reader.zip	candidate/notices/TimeMachine_LICENSE.txt	Upstream notices / attribution
+01-reader.zip	candidate/notices/iTransformer_MIT.txt	Upstream notices / attribution
+01-reader.zip	candidate/observed-packages.txt	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/offline.py	MIT (author-controlled portions)
+01-reader.zip	candidate/original/batch_20261105/controlled_run.py	MIT (author-controlled portions)
+01-reader.zip	candidate/original/batch_20261105/source_manifest.json	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/original/batch_20261118/adapter.py	MIT (author-controlled portions)
+01-reader.zip	candidate/original/batch_20261118/configs.json	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/original/batch_20261118/controlled_extension.py	MIT (author-controlled portions)
+01-reader.zip	candidate/original/batch_20261118/source_manifest.json	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/reader-requirements.txt	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/record_stats.py	MIT (author-controlled portions)
+01-reader.zip	candidate/run.py	MIT (author-controlled portions)
+01-reader.zip	candidate/runtime_files.json	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/runtime_identity.py	MIT (author-controlled portions)
+01-reader.zip	candidate/science_hashes.json	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/tasks.json	Documentation, configuration or packaging; see component terms
+01-reader.zip	candidate/telemetry.py	MIT (author-controlled portions)
+01-reader.zip	candidate/trace_reader.py	MIT (author-controlled portions)
+01-reader.zip	candidate/training_receipt.py	MIT (author-controlled portions)
+01-reader.zip	candidate/verify_sources.py	MIT (author-controlled portions)
+01-reader.zip	candidate/wheel_identity.json	Documentation, configuration or packaging; see component terms
+02-weights.zip	weights/06127c811e84550cb18fa04547870b7c6de5b7ae0bb76a33d36318806dd232d1/metadata.json	CC-BY-4.0
+02-weights.zip	weights/06127c811e84550cb18fa04547870b7c6de5b7ae0bb76a33d36318806dd232d1/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/0690ae709ebfadc706631e2c6fbe36a981cbb77af7532fefc101a280ff7cf70d/metadata.json	CC-BY-4.0
+02-weights.zip	weights/0690ae709ebfadc706631e2c6fbe36a981cbb77af7532fefc101a280ff7cf70d/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/107302d5575a171118c169ba4bb90365a8e059d1db5e969abb2166d1af3b594e/metadata.json	CC-BY-4.0
+02-weights.zip	weights/107302d5575a171118c169ba4bb90365a8e059d1db5e969abb2166d1af3b594e/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/15daeffb4320d403fad62b280554705f1308a5a7539654f21a6f5ba6f32c0634/metadata.json	CC-BY-4.0
+02-weights.zip	weights/15daeffb4320d403fad62b280554705f1308a5a7539654f21a6f5ba6f32c0634/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/2d5970d51197336cd8ed97a497c893df854c90b87d9f43c376477850dc3c5a84/metadata.json	CC-BY-4.0
+02-weights.zip	weights/2d5970d51197336cd8ed97a497c893df854c90b87d9f43c376477850dc3c5a84/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/2e028a95ebfac1e60521f888d4eb7d91f8955c911771b2a8aea23e6d5c7eea7f/metadata.json	CC-BY-4.0
+02-weights.zip	weights/2e028a95ebfac1e60521f888d4eb7d91f8955c911771b2a8aea23e6d5c7eea7f/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/424905c6aaad6d8b10fad72baafa39bd25a3a8a928590c8a5becada8389ae46f/metadata.json	CC-BY-4.0
+02-weights.zip	weights/424905c6aaad6d8b10fad72baafa39bd25a3a8a928590c8a5becada8389ae46f/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/437895a86a1437e8591744afd3d67ef0db840b263f59ac9b82033609b4a07fe3/metadata.json	CC-BY-4.0
+02-weights.zip	weights/437895a86a1437e8591744afd3d67ef0db840b263f59ac9b82033609b4a07fe3/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/518169566bcea94a0f8c53a009ed26fe4ab29d1c5f3804440c9b5f8bf95979af/metadata.json	CC-BY-4.0
+02-weights.zip	weights/518169566bcea94a0f8c53a009ed26fe4ab29d1c5f3804440c9b5f8bf95979af/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/53b6b3118287d2bc238834f68a37862cefa78d3864dc61aa5336dadc331f4f0b/metadata.json	CC-BY-4.0
+02-weights.zip	weights/53b6b3118287d2bc238834f68a37862cefa78d3864dc61aa5336dadc331f4f0b/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/570c618ea6c7653a603305b285fe3648130228ebacff86c518b8bf89c37776a8/metadata.json	CC-BY-4.0
+02-weights.zip	weights/570c618ea6c7653a603305b285fe3648130228ebacff86c518b8bf89c37776a8/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/60830e5e75dd1cc4fbfde9fa276efd91e427fd61fe663f22e93fc38409e5736a/metadata.json	CC-BY-4.0
+02-weights.zip	weights/60830e5e75dd1cc4fbfde9fa276efd91e427fd61fe663f22e93fc38409e5736a/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/705be08215803d9da72e1f172bfbfe534925098d9b7d1bb8c5d42dc0bea2d055/metadata.json	CC-BY-4.0
+02-weights.zip	weights/705be08215803d9da72e1f172bfbfe534925098d9b7d1bb8c5d42dc0bea2d055/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/76a6386c07635eb32091919b38e2965985b8f5239658ad38e10dda7c9059fc20/metadata.json	CC-BY-4.0
+02-weights.zip	weights/76a6386c07635eb32091919b38e2965985b8f5239658ad38e10dda7c9059fc20/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/7984fd98d03dd9de181ae7c808b194cdbcb214640f36d1892267e10edfab8dec/metadata.json	CC-BY-4.0
+02-weights.zip	weights/7984fd98d03dd9de181ae7c808b194cdbcb214640f36d1892267e10edfab8dec/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/7b715562b68182d31d511b920dcf43bfa403a70e5cc5a7a0cb6a501cd83c414e/metadata.json	CC-BY-4.0
+02-weights.zip	weights/7b715562b68182d31d511b920dcf43bfa403a70e5cc5a7a0cb6a501cd83c414e/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/7dd8380524d797a5b32f7353b967ffd99eb9908ba13f5d9276d8db3956d3a510/metadata.json	CC-BY-4.0
+02-weights.zip	weights/7dd8380524d797a5b32f7353b967ffd99eb9908ba13f5d9276d8db3956d3a510/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/817ce5b08890c6dba49283d29a18f76dd527da19a55469bbf4293b117affeccb/metadata.json	CC-BY-4.0
+02-weights.zip	weights/817ce5b08890c6dba49283d29a18f76dd527da19a55469bbf4293b117affeccb/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/9ac175a08c48bf304912d0a5d270ad77e86e3b5c704f8060492b0469fa335c3b/metadata.json	CC-BY-4.0
+02-weights.zip	weights/9ac175a08c48bf304912d0a5d270ad77e86e3b5c704f8060492b0469fa335c3b/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/a038b093f86e5b1e7b34642ab96797f56ca3220fa3e574b9863c029951fd9192/metadata.json	CC-BY-4.0
+02-weights.zip	weights/a038b093f86e5b1e7b34642ab96797f56ca3220fa3e574b9863c029951fd9192/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/a9e50764b3847880824ff23b00b8205b61f2a91f28718dc29b8fe588e50abbe7/metadata.json	CC-BY-4.0
+02-weights.zip	weights/a9e50764b3847880824ff23b00b8205b61f2a91f28718dc29b8fe588e50abbe7/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/acb952d7eb58fcd900fad558fff9718d716216826b9492096a8e8c337f287aa6/metadata.json	CC-BY-4.0
+02-weights.zip	weights/acb952d7eb58fcd900fad558fff9718d716216826b9492096a8e8c337f287aa6/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/ad1f1fd304be2f48d81a872af2a14362ccb44e17acba1aff9068be17f6e0f258/metadata.json	CC-BY-4.0
+02-weights.zip	weights/ad1f1fd304be2f48d81a872af2a14362ccb44e17acba1aff9068be17f6e0f258/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/b6fba59a29dec4bd227338bb7b3779555d36de07ab90e383ba837b649f0b52ca/metadata.json	CC-BY-4.0
+02-weights.zip	weights/b6fba59a29dec4bd227338bb7b3779555d36de07ab90e383ba837b649f0b52ca/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/be94a675456fa8b69e40354eff8f45dc553ae74bfa5dd570c56720c98c568c1a/metadata.json	CC-BY-4.0
+02-weights.zip	weights/be94a675456fa8b69e40354eff8f45dc553ae74bfa5dd570c56720c98c568c1a/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/c7c5d435b9aa4a90c6a7339f7cb5da9bdfa488618074a978e1110b37f2c7fb09/metadata.json	CC-BY-4.0
+02-weights.zip	weights/c7c5d435b9aa4a90c6a7339f7cb5da9bdfa488618074a978e1110b37f2c7fb09/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/d1d9af0dd0d4cb2841fec378551827d9eb82b90687dd9b108ed5756304f55429/metadata.json	CC-BY-4.0
+02-weights.zip	weights/d1d9af0dd0d4cb2841fec378551827d9eb82b90687dd9b108ed5756304f55429/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/dc91fbeb9bb49796ac5902e95013f4530f3c536f48a9887cb022df011c1f58c2/metadata.json	CC-BY-4.0
+02-weights.zip	weights/dc91fbeb9bb49796ac5902e95013f4530f3c536f48a9887cb022df011c1f58c2/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/e0653ae1771ee3f141c9a82d57f10c26085444d59bdc8b18ddf85bfe3b2ebd2f/metadata.json	CC-BY-4.0
+02-weights.zip	weights/e0653ae1771ee3f141c9a82d57f10c26085444d59bdc8b18ddf85bfe3b2ebd2f/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/f3fec2bcac991fa200ea03daa7a58ff35533a4f5a62753d4ca9b787aa0448102/metadata.json	CC-BY-4.0
+02-weights.zip	weights/f3fec2bcac991fa200ea03daa7a58ff35533a4f5a62753d4ca9b787aa0448102/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/fe38d50e29c2757a8c5ca4f10cde3ad573edfeda8aef9131a72313c3e3a102ce/metadata.json	CC-BY-4.0
+02-weights.zip	weights/fe38d50e29c2757a8c5ca4f10cde3ad573edfeda8aef9131a72313c3e3a102ce/tensors.safetensors	CC-BY-4.0
+02-weights.zip	weights/ff045eeb753a953f9d6c6516b99da5f8a2d695edc596f4c72f60266df54b489b/metadata.json	CC-BY-4.0
+02-weights.zip	weights/ff045eeb753a953f9d6c6516b99da5f8a2d695edc596f4c72f60266df54b489b/tensors.safetensors	CC-BY-4.0
+03-predictions.zip	pred/11c72d0bb14b859d9e63937b0475f094618ff48bb338ec290d66d4fa381d3963.npy	CC-BY-4.0
+03-predictions.zip	pred/14bbd792da0318298ba325f6f008bbf59e3923884918fa7682c905bb34077321.npy	CC-BY-4.0
+03-predictions.zip	pred/16bb34c6b6385eb6dccd5c934a0371fc911845b1ede860942472b92d4d5efb90.npy	CC-BY-4.0
+03-predictions.zip	pred/1a2aad9689b6345188443b73fd5a7aba9c978c30a96456c0d5880ec8002e60ba.npy	CC-BY-4.0
+03-predictions.zip	pred/1ace4bc5cc3792cd7a9556b3949af5fcefb430466bc1b09d23be1a3783050e78.npy	CC-BY-4.0
+03-predictions.zip	pred/215b27b371f2bd7abdd2fb4503146a0cec78bb5b914d8049760e15218f16b4fd.npy	CC-BY-4.0
+03-predictions.zip	pred/23cae38c5fb278034b1d15ae03ed366c676140c938b952e5f760a3a59b9fea83.npy	CC-BY-4.0
+03-predictions.zip	pred/465a07251935b14e1bec554fb19910dfbde4f030e0ea05f626b7e5b06feb11fb.npy	CC-BY-4.0
+03-predictions.zip	pred/4dea635c7012c1e385773be3bc1296fa8ae7109a23a5d889bb4e801879e13e2c.npy	CC-BY-4.0
+03-predictions.zip	pred/4f49ebed534cb6388456d90af2863b8213ee88763c24c77bbee0298c6887e6d3.npy	CC-BY-4.0
+03-predictions.zip	pred/541c59e209c27fa5e3787684f4420635a436286bbb30b0540e4a7d104990496c.npy	CC-BY-4.0
+03-predictions.zip	pred/61cda87e4f87410d95190b200f19a10262ad9a45ccfe90f44467c2a8a61e2da4.npy	CC-BY-4.0
+03-predictions.zip	pred/6d1f4785ffd68a9acc61e655fa451f5de35e144dabba7d269096750107ad3d39.npy	CC-BY-4.0
+03-predictions.zip	pred/6fb302c47c69ca3eedb3541215bd3dc4aad28385599c3d502f31ade7aa07ad7a.npy	CC-BY-4.0
+03-predictions.zip	pred/72623c3c2b2dfe13746ff6aa8690f7be5c032f84714a8f1971d49e722cc91f27.npy	CC-BY-4.0
+03-predictions.zip	pred/734ee4d0abf7d91bc0a6aa78e8c90d7680d7096c866f4ddf7d316cc0c5227da7.npy	CC-BY-4.0
+03-predictions.zip	pred/751b3b645b89a5aca363176c1abc47ffa34b76aec4b7b8ad1011d90f56aa751d.npy	CC-BY-4.0
+03-predictions.zip	pred/82d774e81fb4220a5c0ff1e6771fe1d2e8b1fb381993fca08789f8d7d293f105.npy	CC-BY-4.0
+03-predictions.zip	pred/845cb7328a3103e081c6931be7db66a3c29a8b282d48819dfe0a5a1491a2214e.npy	CC-BY-4.0
+03-predictions.zip	pred/8f37196131004b7c5c6397ad01f95116bcce983b1d5daf13daa52d29a0245b16.npy	CC-BY-4.0
+03-predictions.zip	pred/95176cbe8f51469a3decd91f1871253e29a65a7c1bf8aafd922991d760972e4e.npy	CC-BY-4.0
+03-predictions.zip	pred/ab76ed9a0eec5862d9a1ef996d719d491c728f86e37260beee95d02caff5e085.npy	CC-BY-4.0
+03-predictions.zip	pred/afed1cd9ec2b0780bf2449e88e107a84a60f5f9fbdc8cf99f37bc3aa1a8ee9b4.npy	CC-BY-4.0
+03-predictions.zip	pred/ba2afefe105719df5f55f5c9ed80cf7542275a83bd64db4a17f03bab14dc6b4b.npy	CC-BY-4.0
+03-predictions.zip	pred/ca45f13bb33945976125b1811be8b8c235c514c2ecfe8a540a15b797208f7b9a.npy	CC-BY-4.0
+03-predictions.zip	pred/dec638d77a1cb072916b374c031c2f789864ab37d28855622118148fe7170361.npy	CC-BY-4.0
+03-predictions.zip	pred/ea1dcac44e4fbd8787f8cb9f93d8163b61d28dab3481bc8a583701baf2776210.npy	CC-BY-4.0
+03-predictions.zip	pred/ee276ac12ed6b64c260bdb20c9c6e680881cc4d4db9281695694ef9cda8bd33b.npy	CC-BY-4.0
+03-predictions.zip	pred/ef8032ff85c9170c8746dec9ddca1337d0f707efaf46e9e2aab305af59573779.npy	CC-BY-4.0
+03-predictions.zip	pred/f1f8b9878bc88dc4c8aa75f65a6743e346f1a0ea9da4c02125cabfaee4458522.npy	CC-BY-4.0
+03-predictions.zip	pred/f40cdae97a6ee303054be1ed4b646ff723fddf3e56e1c9c32c31cc1fed114f24.npy	CC-BY-4.0
+03-predictions.zip	pred/f63fe40b186b511af2fcb2133348c621ed3381e337b670ae885ace32c63bdceb.npy	CC-BY-4.0
+04-science.zip	candidate/science/C04_ACTIVE_AND_INACTIVE_MODULES.tsv	CC-BY-4.0
+04-science.zip	candidate/science/C04_EIGHT_CONDITIONS_PATH_SUMMARY.tsv	CC-BY-4.0
+04-science.zip	candidate/science/C04_SELECTIVE_SCAN_EVIDENCE.tsv	CC-BY-4.0
+04-science.zip	candidate/science/c02_actual_scores.tsv	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/3/B1/events.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/3/B1/links.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/3/B32/events.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/3/B32/links.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/4/B1/events.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/4/B1/links.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/4/B32/events.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/4/B32/links.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/7/B1/events.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/7/B1/links.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/7/B32/events.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/7/B32/links.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/8/B1/events.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/8/B1/links.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/8/B32/events.json	CC-BY-4.0
+04-science.zip	candidate/science/diagnostics/8/B32/links.json	CC-BY-4.0
+04-science.zip	candidate/science/endpoints.tsv	CC-BY-4.0
+04-science.zip	candidate/science/epochs.tsv	CC-BY-4.0
+04-science.zip	candidate/science/group_summary.tsv	CC-BY-4.0
+04-science.zip	candidate/science/metrics.tsv	CC-BY-4.0
+04-science.zip	candidate/science/run_configurations.json	CC-BY-4.0
+04-science.zip	candidate/science/selection.tsv	CC-BY-4.0
+04-science.zip	candidate/science/table13.csv	CC-BY-4.0
+04-science.zip	candidate/science/timing_groups.csv	CC-BY-4.0
+04-science.zip	candidate/science/timings.tsv	CC-BY-4.0
+04-science.zip	candidate/science/training_stops.tsv	CC-BY-4.0
+05-resource-guide.zip	ARCHIVES_01_TO_04.sha256	Documentation, configuration or packaging; see component terms
+05-resource-guide.zip	CITATION.cff	Documentation, configuration or packaging; see component terms
+05-resource-guide.zip	LICENSE	Documentation, configuration or packaging; see component terms
+05-resource-guide.zip	LICENSE_SCOPE.tsv	Documentation, configuration or packaging; see component terms
+05-resource-guide.zip	MEMBERS_01_TO_04.tsv	Documentation, configuration or packaging; see component terms
+05-resource-guide.zip	RESOURCE_MAP.tsv	CC-BY-4.0
+05-resource-guide.zip	START_HERE.md	Documentation, configuration or packaging; see component terms
+05-resource-guide.zip	ZENODO_METADATA_CANDIDATE.json	Documentation, configuration or packaging; see component terms
+05-resource-guide.zip	reader_functional_validation/replay.tsv	CC-BY-4.0
+05-resource-guide.zip	reader_functional_validation/scope.json	CC-BY-4.0

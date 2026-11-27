@@ -1,0 +1,6460 @@
+{
+ "cpu_ops": [
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 6104,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 6112,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 6139,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 6150,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 6170,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 6174,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 6868,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 6876,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 6899,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 6906,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 6999,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::exp",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7010,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::neg",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7085,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::chunk",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7172,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7178,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7185,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7194,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7200,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7207,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7209,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7212,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7466,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7473,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7483,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7490,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7493,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7496,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7501,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7520,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7572,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7575,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7580,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7582,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_conv_depthwise2d",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7595,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7601,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::resize_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7612,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7651,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "ts": 7655,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7780,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7787,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::silu",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 7846,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8055,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8061,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8077,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8082,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8086,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8089,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8104,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8139,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8199,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8202,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8205,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8209,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8215,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8218,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split_with_sizes",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8658,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8666,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8671,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8674,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8715,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8718,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8720,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8730,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 8732,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9344,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9351,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9368,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9372,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9517,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9521,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9535,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9538,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9559,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9561,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9564,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9567,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9583,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9695,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9699,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9714,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9719,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9732,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9734,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9736,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9739,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9752,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 9858,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "SelectiveScanFn",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10065,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10324,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10329,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10419,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10422,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10465,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10469,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10492,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10494,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10505,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10591,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10596,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10604,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10607,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::select",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10614,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10622,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10628,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10631,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10867,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10872,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10945,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10947,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10950,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10953,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10962,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10966,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10970,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 10975,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "ts": 11338,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 11884,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 11891,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 11914,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 11921,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 11938,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 11941,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12441,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12446,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12460,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12464,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::exp",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12524,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::neg",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12572,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::chunk",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12629,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12633,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12638,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12642,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12646,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12651,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12653,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 12655,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12881,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12887,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12895,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12900,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12901,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12904,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12907,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12925,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12966,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12969,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12974,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12976,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_conv_depthwise2d",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12986,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 12991,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::resize_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 13002,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 13034,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "ts": 13038,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13118,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13123,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::silu",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13168,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13300,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13304,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13320,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13325,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13328,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13330,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13343,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13376,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13433,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13435,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13438,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13441,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13447,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13449,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split_with_sizes",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13847,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13854,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13859,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13862,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13899,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13901,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13904,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13913,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 13915,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14321,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14327,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14343,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14347,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14417,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14420,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14433,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14436,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14450,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14451,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14454,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14457,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14471,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14575,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14579,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14593,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14596,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14610,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14611,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14613,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14616,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14629,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "SelectiveScanFn",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 14908,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15074,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15079,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15163,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15167,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15201,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15204,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15222,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15224,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15525,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15626,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15632,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15640,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15644,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::select",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15651,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15658,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15664,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15666,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15836,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15840,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15916,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15918,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15921,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15923,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15932,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15935,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15940,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 15946,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "ts": 16290,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 16993,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 16998,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 17005,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 17010,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 17012,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 17014,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 17018,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 17038,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 17083,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 17086,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 17091,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 17093,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::cudnn_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 17102,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 26019,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 26034,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::add_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 26043,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 26100,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "ts": 26105,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26601,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26607,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26616,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26624,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26628,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26633,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26635,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::cudnn_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26645,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26751,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26758,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::add_",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26763,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26797,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "ts": 26800,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 27473,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 27479,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 27498,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 27506,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 27524,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 27528,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28030,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28035,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28051,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28055,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28116,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::exp",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28123,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::neg",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28176,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::chunk",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28239,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28244,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28251,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28258,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28263,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28269,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28270,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28272,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28479,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28484,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28491,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28496,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28498,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28502,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28506,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28524,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28571,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28574,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28579,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28581,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_conv_depthwise2d",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28592,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28597,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::resize_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28610,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28649,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "ts": 28652,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28739,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28746,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::silu",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28807,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28953,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28957,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28975,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28980,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28985,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 28987,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29001,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29037,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29098,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29101,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29105,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29109,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29116,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29119,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split_with_sizes",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29542,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29551,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29556,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29559,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29597,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29599,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29602,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29611,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 29613,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30031,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30037,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30054,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30058,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30131,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30134,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30148,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30151,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30166,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30168,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30171,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30174,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30189,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30294,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30298,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30312,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30315,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30328,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30329,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30331,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30334,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30346,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30459,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "SelectiveScanFn",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30638,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30808,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30813,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30899,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30902,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30941,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30945,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30965,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30968,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 30979,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31067,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31073,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31079,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31082,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::select",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31089,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31098,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31104,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31107,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31272,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31276,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31367,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31369,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31372,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31375,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31381,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31384,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31390,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31396,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "ts": 31751,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32187,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32192,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32210,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32215,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32230,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32232,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32669,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32675,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32689,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32694,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32761,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::exp",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32767,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::neg",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32821,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::chunk",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32880,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32884,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32890,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32895,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32899,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::narrow",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32904,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32906,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 32908,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33110,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33115,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33122,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33126,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33128,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33130,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33133,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33150,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33189,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33196,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33201,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33203,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_conv_depthwise2d",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33215,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33219,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::resize_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33232,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33272,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "ts": 33276,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33358,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33363,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::silu",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33407,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33545,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33549,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33565,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33570,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33573,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33576,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33593,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33628,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33685,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33688,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33690,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33693,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33699,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 33701,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::split_with_sizes",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34104,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34111,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34116,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34119,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34166,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34168,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34171,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34180,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34182,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34582,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34588,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34603,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34608,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34678,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34681,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34694,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34697,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34711,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34712,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34715,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34718,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34732,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34835,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34839,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34853,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34857,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34870,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34871,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34873,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34876,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34888,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 34992,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::to",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35025,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "SelectiveScanFn",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35165,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35337,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35342,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35428,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35432,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35469,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35472,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35494,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35497,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35522,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35617,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35623,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35632,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35635,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::select",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35642,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35649,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::slice",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35655,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35658,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::permute",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35830,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35835,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::linear",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35915,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::t",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35917,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::transpose",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35919,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35922,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::matmul",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35928,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35931,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35936,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::mm",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 35942,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_unsafe_view",
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "ts": 36295,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37104,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37109,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37116,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::contiguous",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37121,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::clone",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37122,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty_like",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37125,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::empty",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37127,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::copy_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37145,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37189,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37192,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37197,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37199,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::cudnn_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37207,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37322,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37328,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::add_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37333,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37368,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "ts": 37371,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::conv1d",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37704,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37708,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37713,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37717,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37720,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::unsqueeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37725,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37727,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::cudnn_convolution",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37733,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::reshape",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37847,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::_reshape_alias",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37853,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::add_",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37858,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::squeeze",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37896,
+   "pid": 1,
+   "tid": 1
+  },
+  {
+   "op": "aten::as_strided",
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "ts": 37899,
+   "pid": 1,
+   "tid": 1
+  }
+ ],
+ "device_kernels": [
+  {
+   "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float>, unsigned int, float, 4> >(at::native::ReduceOp<float, at::native::MeanOps<float, float>, unsigned int, float, 4>)",
+   "correlation": 1,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 3295,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 2,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 3476,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::pair<float, float> >, unsigned int, float, 2> >(at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::pair<float, float> >, unsigned int, float, 2>)",
+   "correlation": 3,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 3610,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, at::detail::Array<char*, 2> >(int, at::native::CUDAFunctorOnSelf_add<float>, at::detail::Array<char*, 2>)",
+   "correlation": 4,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 3686,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::sqrt_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::sqrt_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 5,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 3755,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+   "correlation": 6,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 3819,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy<float, unsigned int, 3, 64, 64>(float*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<float, unsigned int, 64, 64>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+   "correlation": 7,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 4057,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 12,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 5080,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 14,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 6571,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 15,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 7045,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "operators": [
+    "aten::exp"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 16,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 7107,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "operators": [
+    "aten::neg"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 17,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 7540,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel<0, float, int>(at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 1ul, at::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "correlation": 18,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 7630,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention",
+    "C04/encoder.attn_layers.0.attention.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::_conv_depthwise2d"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 19,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 7871,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "operators": [
+    "aten::silu"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 20,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 8115,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "operators": [
+    "aten::reshape",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 23,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 8560,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x128_tn",
+   "correlation": 26,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 9151,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 27,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 9597,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 28,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 9761,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 4, 1, false, true, true, true, float, float> >(SSMParamsBase)",
+   "correlation": 29,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 10522,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "operators": [
+    "SelectiveScanFn"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tt",
+   "correlation": 32,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 11310,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::index_elementwise_kernel<128, 4, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1}>(int, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1})",
+   "correlation": 33,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 11522,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 34,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 12318,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 35,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 12545,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "operators": [
+    "aten::exp"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 36,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 12587,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "operators": [
+    "aten::neg"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 37,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 12938,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel<0, float, int>(at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 1ul, at::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "correlation": 38,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 13016,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r",
+    "C04/encoder.attn_layers.0.attention_r.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::_conv_depthwise2d"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 39,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 13188,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "operators": [
+    "aten::silu"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 40,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 13354,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "operators": [
+    "aten::reshape",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 42,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 13762,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x128_tn",
+   "correlation": 44,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 14219,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 45,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 14484,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 46,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 14638,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 4, 1, false, true, true, true, float, float> >(SSMParamsBase)",
+   "correlation": 49,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 15543,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "operators": [
+    "SelectiveScanFn"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tt",
+   "correlation": 51,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 16261,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.attention_r"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::index_elementwise_kernel<128, 4, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1}>(int, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1})",
+   "correlation": 52,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 16444,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+   "correlation": 53,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 16497,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+   "correlation": 54,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 16534,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+   "correlation": 55,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 16712,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 56,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 17052,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void cudnn::cnn::kern_precompute_indices<false>(int*, int, int, int, int, int)",
+   "correlation": 168,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 24812,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::cudnn_convolution"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void precomputed_convolve_sgemm<float, 1024, 5, 5, 4, 3, 3, 1, false>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, bool, float const*, float const*, int*)",
+   "correlation": 169,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 25067,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::cudnn_convolution"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 170,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 26075,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv1"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::add_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 171,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 26312,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void cudnn::cnn::kern_precompute_indices<false>(int*, int, int, int, int, int)",
+   "correlation": 175,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 26711,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::cudnn_convolution"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void precomputed_convolve_sgemm<float, 1024, 5, 5, 4, 3, 3, 1, false>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, bool, float const*, float const*, int*)",
+   "correlation": 176,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 26731,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::cudnn_convolution"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 177,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 26778,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.0.conv2"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::add_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 178,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 26980,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+   "correlation": 179,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 27124,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 180,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 27882,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 181,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 28147,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "operators": [
+    "aten::exp"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 182,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 28193,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "operators": [
+    "aten::neg"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 183,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 28543,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel<0, float, int>(at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 1ul, at::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "correlation": 184,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 28629,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention",
+    "C04/encoder.attn_layers.1.attention.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::_conv_depthwise2d"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 185,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 28831,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "operators": [
+    "aten::silu"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 186,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 29013,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "operators": [
+    "aten::reshape",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 188,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 29451,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x128_tn",
+   "correlation": 190,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 29924,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 191,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 30202,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 192,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 30355,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 4, 1, false, true, true, true, float, float> >(SSMParamsBase)",
+   "correlation": 193,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 30997,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "operators": [
+    "SelectiveScanFn"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tt",
+   "correlation": 195,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 31722,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::index_elementwise_kernel<128, 4, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1}>(int, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1})",
+   "correlation": 196,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 31920,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 197,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 32546,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 198,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 32791,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "operators": [
+    "aten::exp"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 199,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 32837,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "operators": [
+    "aten::neg"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 200,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 33163,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel<0, float, int>(at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 4ul, at::DefaultPtrTraits, int>, at::GenericPackedTensorAccessor<float, 1ul, at::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "correlation": 201,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 33249,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r",
+    "C04/encoder.attn_layers.1.attention_r.conv1d"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::_conv_depthwise2d"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::(anonymous namespace)::silu_kernel(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 202,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 33430,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "operators": [
+    "aten::silu"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 203,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 33604,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "operators": [
+    "aten::reshape",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 205,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 34018,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x128_tn",
+   "correlation": 207,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 34481,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "operators": [
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 208,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 34745,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 209,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 34897,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "operators": [
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void selective_scan_fwd_kernel<Selective_Scan_fwd_kernel_traits<32, 4, 1, false, true, true, true, float, float> >(SSMParamsBase)",
+   "correlation": 210,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 35543,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "operators": [
+    "SelectiveScanFn"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tt",
+   "correlation": 212,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 36250,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.attention_r"
+   ],
+   "operators": [
+    "aten::linear",
+    "aten::matmul",
+    "aten::mm"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::index_elementwise_kernel<128, 4, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1}>(int, at::native::flip_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&)::{lambda(int)#1})",
+   "correlation": 213,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 36497,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+   "correlation": 214,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 36562,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3> >(int, at::native::CUDAFunctor_add<float>, at::detail::Array<char*, 3>)",
+   "correlation": 215,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 36612,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+   "correlation": 216,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 36847,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 217,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 37160,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::contiguous",
+    "aten::clone",
+    "aten::copy_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void cudnn::cnn::kern_precompute_indices<false>(int*, int, int, int, int, int)",
+   "correlation": 221,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 37279,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::cudnn_convolution"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void precomputed_convolve_sgemm<float, 1024, 5, 5, 4, 3, 3, 1, false>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, bool, float const*, float const*, int*)",
+   "correlation": 222,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 37298,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::cudnn_convolution"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 223,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 37348,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv1"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::add_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2> >(int, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, at::detail::Array<char*, 2>)",
+   "correlation": 224,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 37477,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void cudnn::cnn::kern_precompute_indices<false>(int*, int, int, int, int, int)",
+   "correlation": 228,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 37798,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::cudnn_convolution"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void precomputed_convolve_sgemm<float, 1024, 5, 5, 4, 3, 3, 1, false>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, bool, float const*, float const*, int*)",
+   "correlation": 229,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 37821,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::cudnn_convolution"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 230,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 37874,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [
+    "C04/encoder.attn_layers.1.conv2"
+   ],
+   "operators": [
+    "aten::conv1d",
+    "aten::convolution",
+    "aten::_convolution",
+    "aten::add_"
+   ],
+   "attribution": "linked",
+   "reason": null
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 231,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 38097,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+   "correlation": 232,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 38240,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+   "correlation": 233,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 38432,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "ampere_sgemm_32x32_sliced1x4_tn",
+   "correlation": 236,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 38946,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void splitKreduce_kernel<32, 16, int, float, float, float, float, true, true, false>(cublasSplitKParams<float>, float const*, float const*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*)",
+   "correlation": 237,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 38997,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 238,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 47168,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+   "correlation": 239,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 47238,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+   "correlation": 240,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 47374,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  },
+  {
+   "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+   "correlation": 241,
+   "device": 0,
+   "launch_api": "cudaLaunchKernel",
+   "launch_ts": 47422,
+   "cpu_pid": 1,
+   "cpu_tid": 1,
+   "ranges": [],
+   "operators": [],
+   "attribution": "unidentified",
+   "reason": "no_enclosing_module"
+  }
+ ],
+ "scope_count": 12,
+ "module_kernel_status": "linked evidence present"
+}

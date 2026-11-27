@@ -1,0 +1,121 @@
+{
+  "original/batch_20261105/src/data_provider/data_loader.py": {
+    "sha256": "8e68d2d9ed29f74a7645a96cebe6aee20d53722f4ca993a8f1e6d4b5a997193c",
+    "input_sha256": "8e68d2d9ed29f74a7645a96cebe6aee20d53722f4ca993a8f1e6d4b5a997193c",
+    "url": "https://raw.githubusercontent.com/thuml/iTransformer/c2426e68ca13f74aaec08045c5c724d8ad328124/data_provider/data_loader.py",
+    "adapt": false,
+    "rights": "iTransformer MIT"
+  },
+  "original/batch_20261105/src/layers/Embed.py": {
+    "sha256": "fa23f3680014bcc63674fba0eb3594cfa4c4f81882c5d2452936fda081ad49e0",
+    "input_sha256": "fa23f3680014bcc63674fba0eb3594cfa4c4f81882c5d2452936fda081ad49e0",
+    "url": "https://raw.githubusercontent.com/wzhwzhwzh0921/S-D-Mamba/e7e8bf04066135afa43d85b0a87afa97cda16e3f/layers/Embed.py",
+    "adapt": false,
+    "rights": "no demonstrated whole-file grant; original-provider acquisition only"
+  },
+  "original/batch_20261105/src/layers/Mamba_EncDec.py": {
+    "sha256": "8f89aefe9a44c59856e1743e66e3df7ec1d6bef110c3f6247cfdf6644e1af33d",
+    "input_sha256": "8f89aefe9a44c59856e1743e66e3df7ec1d6bef110c3f6247cfdf6644e1af33d",
+    "url": "https://raw.githubusercontent.com/wzhwzhwzh0921/S-D-Mamba/e7e8bf04066135afa43d85b0a87afa97cda16e3f/layers/Mamba_EncDec.py",
+    "adapt": false,
+    "rights": "no demonstrated whole-file grant; original-provider acquisition only"
+  },
+  "original/batch_20261105/src/layers/SelfAttention_Family.py": {
+    "sha256": "b60d8a239e4ab36b2ea92f43c5e8270eee8e1935e64bfbdab2950f3253b2603d",
+    "input_sha256": "38ac67428d528b8e145e4944ca059b40629a8446c891142602d5aaadc38dfd9e",
+    "url": "https://raw.githubusercontent.com/thuml/iTransformer/c2426e68ca13f74aaec08045c5c724d8ad328124/layers/SelfAttention_Family.py",
+    "adapt": true,
+    "rights": "MIT parent; Flowformer MIT, FlashAttention-PyTorch MIT, Informer Apache-2.0; mixed provenance"
+  },
+  "original/batch_20261105/src/layers/Transformer_EncDec.py": {
+    "sha256": "985c31f4ae187b08afaa9663dc960a40544b2ec33ab55389ceab3930edc1ce02",
+    "input_sha256": "985c31f4ae187b08afaa9663dc960a40544b2ec33ab55389ceab3930edc1ce02",
+    "url": "https://raw.githubusercontent.com/thuml/iTransformer/c2426e68ca13f74aaec08045c5c724d8ad328124/layers/Transformer_EncDec.py",
+    "adapt": false,
+    "rights": "iTransformer MIT"
+  },
+  "original/batch_20261105/src/model/iTransformer.py": {
+    "sha256": "6f34777a5a12c253a293f79e7e1fd5b6f79ac100b443951e051e269e7e2542db",
+    "input_sha256": "6f34777a5a12c253a293f79e7e1fd5b6f79ac100b443951e051e269e7e2542db",
+    "url": "https://raw.githubusercontent.com/thuml/iTransformer/c2426e68ca13f74aaec08045c5c724d8ad328124/model/iTransformer.py",
+    "adapt": false,
+    "rights": "iTransformer MIT"
+  },
+  "original/batch_20261105/src/model/S_Mamba.py": {
+    "sha256": "48952b3906962917bc76345b5247ce350cae3243915142896b1952b4813b5fc9",
+    "input_sha256": "48952b3906962917bc76345b5247ce350cae3243915142896b1952b4813b5fc9",
+    "url": "https://raw.githubusercontent.com/wzhwzhwzh0921/S-D-Mamba/e7e8bf04066135afa43d85b0a87afa97cda16e3f/model/S_Mamba.py",
+    "adapt": false,
+    "rights": "no demonstrated whole-file grant; original-provider acquisition only"
+  },
+  "original/batch_20261105/src/utils/masking.py": {
+    "sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef",
+    "input_sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef",
+    "url": "https://raw.githubusercontent.com/thuml/iTransformer/c2426e68ca13f74aaec08045c5c724d8ad328124/utils/masking.py",
+    "adapt": false,
+    "rights": "iTransformer MIT"
+  },
+  "original/batch_20261105/src/utils/timefeatures.py": {
+    "sha256": "319b3da2ef15ccae95162b1b4f4a9a0b0da63fa0062a7f6006a06dd567258d85",
+    "input_sha256": "319b3da2ef15ccae95162b1b4f4a9a0b0da63fa0062a7f6006a06dd567258d85",
+    "url": "https://raw.githubusercontent.com/thuml/iTransformer/c2426e68ca13f74aaec08045c5c724d8ad328124/utils/timefeatures.py",
+    "adapt": false,
+    "rights": "Amazon/GluonTS Apache-2.0 header"
+  },
+  "original/batch_20261118/src/data_provider/data_loader.py": {
+    "sha256": "8e68d2d9ed29f74a7645a96cebe6aee20d53722f4ca993a8f1e6d4b5a997193c",
+    "input_sha256": "8e68d2d9ed29f74a7645a96cebe6aee20d53722f4ca993a8f1e6d4b5a997193c",
+    "url": "https://raw.githubusercontent.com/thuml/iTransformer/c2426e68ca13f74aaec08045c5c724d8ad328124/data_provider/data_loader.py",
+    "adapt": false,
+    "rights": "iTransformer MIT"
+  },
+  "original/batch_20261118/src/utils/timefeatures.py": {
+    "sha256": "319b3da2ef15ccae95162b1b4f4a9a0b0da63fa0062a7f6006a06dd567258d85",
+    "input_sha256": "319b3da2ef15ccae95162b1b4f4a9a0b0da63fa0062a7f6006a06dd567258d85",
+    "url": "https://raw.githubusercontent.com/thuml/iTransformer/c2426e68ca13f74aaec08045c5c724d8ad328124/utils/timefeatures.py",
+    "adapt": false,
+    "rights": "Amazon/GluonTS Apache-2.0 header"
+  },
+  "original/batch_20261118/vendor/TimeMachine/models/TimeMachine.py": {
+    "sha256": "446f4d52a1fe3b6b6a72f844a9d228dbf1161a0ab286addaaff039538685ef0f",
+    "input_sha256": "446f4d52a1fe3b6b6a72f844a9d228dbf1161a0ab286addaaff039538685ef0f",
+    "url": "https://raw.githubusercontent.com/Atik-Ahamed/TimeMachine/5bf17a728349c674eceafc28a90f22b904e38c2d/TimeMachine_supervised/models/TimeMachine.py",
+    "adapt": false,
+    "rights": "Apache-2.0; retain respective notices and MIT RevIN attribution where applicable"
+  },
+  "original/batch_20261118/vendor/TimeMachine/RevIN/RevIN.py": {
+    "sha256": "b1f64b2933bc0b6fa88c3bf377851cad8a576c78e2d433929aa15d31dab60039",
+    "input_sha256": "b1f64b2933bc0b6fa88c3bf377851cad8a576c78e2d433929aa15d31dab60039",
+    "url": "https://raw.githubusercontent.com/Atik-Ahamed/TimeMachine/5bf17a728349c674eceafc28a90f22b904e38c2d/TimeMachine_supervised/RevIN/RevIN.py",
+    "adapt": false,
+    "rights": "Apache-2.0; retain respective notices and MIT RevIN attribution where applicable"
+  },
+  "original/batch_20261118/vendor/PatchTST/layers/PatchTST_backbone.py": {
+    "sha256": "df67173153787c2356bdfb6491159cd754332ef7382986efe879e1fbea8ebf26",
+    "input_sha256": "df67173153787c2356bdfb6491159cd754332ef7382986efe879e1fbea8ebf26",
+    "url": "https://raw.githubusercontent.com/yuqinie98/PatchTST/204c21efe0b39603ad6e2ca640ef5896646ab1a9/PatchTST_supervised/layers/PatchTST_backbone.py",
+    "adapt": false,
+    "rights": "Apache-2.0; retain respective notices and MIT RevIN attribution where applicable"
+  },
+  "original/batch_20261118/vendor/PatchTST/layers/PatchTST_layers.py": {
+    "sha256": "21c06c70a90c60ee2a269b5c600c702834dea22cdfd72915e6b0f8b4a28db3f6",
+    "input_sha256": "21c06c70a90c60ee2a269b5c600c702834dea22cdfd72915e6b0f8b4a28db3f6",
+    "url": "https://raw.githubusercontent.com/yuqinie98/PatchTST/204c21efe0b39603ad6e2ca640ef5896646ab1a9/PatchTST_supervised/layers/PatchTST_layers.py",
+    "adapt": false,
+    "rights": "Apache-2.0; retain respective notices and MIT RevIN attribution where applicable"
+  },
+  "original/batch_20261118/vendor/PatchTST/layers/RevIN.py": {
+    "sha256": "e64c0ccded9228b347134e7368420d3fb10f70c75145b5ff2d8bdd8c3af59df6",
+    "input_sha256": "e64c0ccded9228b347134e7368420d3fb10f70c75145b5ff2d8bdd8c3af59df6",
+    "url": "https://raw.githubusercontent.com/yuqinie98/PatchTST/204c21efe0b39603ad6e2ca640ef5896646ab1a9/PatchTST_supervised/layers/RevIN.py",
+    "adapt": false,
+    "rights": "Apache-2.0; retain respective notices and MIT RevIN attribution where applicable"
+  },
+  "original/batch_20261118/vendor/PatchTST/models/PatchTST.py": {
+    "sha256": "49d8bb865e1226d6338842f4b33c4bc6992cefb048dc2a4a5a8c410ca708586b",
+    "input_sha256": "49d8bb865e1226d6338842f4b33c4bc6992cefb048dc2a4a5a8c410ca708586b",
+    "url": "https://raw.githubusercontent.com/yuqinie98/PatchTST/204c21efe0b39603ad6e2ca640ef5896646ab1a9/PatchTST_supervised/models/PatchTST.py",
+    "adapt": false,
+    "rights": "Apache-2.0; retain respective notices and MIT RevIN attribution where applicable"
+  }
+}

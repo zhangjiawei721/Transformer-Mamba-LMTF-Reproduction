@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this resource and the accompanying review."
+title: "ETTh1 Reproduction Resources for Transformer and Mamba Models for Long-Term Multivariate Time-Series Forecasting: A Review"
+type: software
+version: "1.0"
+authors:
+  - family-names: Zhang
+    given-names: Jiawei
